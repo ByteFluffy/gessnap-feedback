@@ -27,9 +27,10 @@ body:
         - "Drag Snapping & Layout Editor"
         - "Hotkeys"
         - "Hot Corners"
-        - "Multi-display & Workspace Restore"
+        - "Multi-display & Workspaces"
+        - "Action Sequences & Script Library"
+        - "Scrolling"
         - "Empty Desktop Cleanup"
-        - "Scroll & Script Library"
         - "Other"
     validations:
       required: true

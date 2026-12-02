@@ -8,7 +8,7 @@ Please **do not** disclose security vulnerabilities or privacy issues in public 
 
 Instead, send a private report to [support@gessnap.com](mailto:support@gessnap.com) with:
 
-- The affected GesSnap version and build number (e.g. `0.1.0 (52)`)
+- The affected GesSnap version and build number (e.g. `0.1.0 (77)`)
 - Your macOS version and Mac architecture (`Apple Silicon` / `Intel`)
 - Clear steps to reproduce the issue and any relevant details
 

@@ -1,5 +1,5 @@
 name: "🐛 Bug Report"
-description: "Report issues with window snapping, gesture recognition, stutter, multi-display, empty desktop cleanup, or Settings UI"
+description: "Report issues with window snapping, gestures, workspaces, automation, multi-display, or Settings UI"
 title: "[Bug]: "
 labels: ["bug"]
 body:
@@ -31,8 +31,8 @@ body:
     id: gessnap_version
     attributes:
       label: GesSnap Version & Build
-      description: For example `0.1.0 (52)`
-      placeholder: "0.1.0 (52)"
+      description: For example `0.1.0 (77)`
+      placeholder: "0.1.0 (77)"
     validations:
       required: true
   - type: input
@@ -80,8 +80,10 @@ body:
         - "Trackpad & Magic Mouse"
         - "Drag Snapping & Layout Editor"
         - "Hotkeys / Hot Corners"
+        - "Workspaces & Action Sequences"
         - "Multi-display"
         - "Empty Desktop Cleanup"
+        - "Pro License & Activation"
         - "Installation & Permissions"
         - "Settings UI / Localization"
         - "Performance / Stutter"
