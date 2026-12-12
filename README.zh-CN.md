@@ -1,0 +1,35 @@
+# GesSnap — Mac 窗口管理、分屏与手势反馈
+
+[English](README.md) · **简体中文**
+
+GesSnap 是一款 Mac 窗口管理工具，支持拖拽分屏、鼠标手势和触控板手势。你可以给每台外接显示器单独选布局，移动一个窗口或一次排列多个窗口。这里提供安装包、使用指南和公开反馈渠道。GesSnap 是闭源软件。
+
+**[从 GitHub 下载最新版 GesSnap](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)** · [v0.1.0（Build 96）发布说明](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build96)
+
+Build 96 是适用于 **macOS 13 及以上版本**的通用安装包，支持 Apple 芯片和 Intel Mac。应用使用临时签名（ad hoc），尚未通过 Apple 公证。首次打开遇到提示时，请参考[安装与权限指南](https://gessnap.com/guide/)。
+
+## Mac 怎么拖拽分屏？
+
+在「设置 → 布局与桌面」选择显示器和布局。要移动一个窗口，请按「通用 → 拖动吸附」的设置按住触发键，拖动窗口标题栏到高亮分区。要一次移动多个已打开的窗口，请点「排列窗口」。
+
+- [用户指南](docs/guide.zh-CN.md)介绍鼠标与触控板手势、快捷键、多屏布局和本地备份。
+- [常见问题](docs/faq.zh-CN.md)解答拖拽分屏没反应、触控板手势冲突、换机解绑等问题。
+- [多屏工作流示例](https://gessnap.com/workflows/)介绍如何在不同屏幕间安排应用窗口。
+
+## 获取帮助
+
+请先[搜索现有问题](https://github.com/ByteFluffy/gessnap-feedback/issues)。如果有人遇到相同问题，可以在原帖补充你的版本号和复现条件。中英文反馈都可以。
+
+| 遇到的情况 | 联系方式 |
+| --- | --- |
+| 功能异常、卡顿或崩溃 | [报告问题](https://github.com/ByteFluffy/gessnap-feedback/issues/new?template=bug_report.yml) |
+| 不清楚某个设置或操作 | [使用咨询](https://github.com/ByteFluffy/gessnap-feedback/issues/new?template=question.yml) |
+| 希望增加功能或改善操作 | [提交建议](https://github.com/ByteFluffy/gessnap-feedback/issues/new?template=feature_request.yml) |
+| 订单、找回密钥或旧 Mac 无法访问 | [私下联系支持](mailto:support@gessnap.com) |
+| 安全漏洞或隐私问题 | [私下报告](SECURITY.md) |
+
+报告问题时，请写明「设置 → 通用 → 软件更新」里的版本和构建号、macOS 版本、出问题的应用和最短复现步骤。手势问题请写清设备和触发方式，多屏问题请说明希望窗口移动到哪块屏幕。
+
+**公开问题和附件任何人都能看到。** 截图前请遮挡姓名、窗口标题、文件路径和私人网址。请勿上传许可密钥、付款凭证、订单号或完整配置文件。
+
+[官网](https://gessnap.com/) · [隐私政策](https://gessnap.com/privacy/) · [使用条款与退款](https://gessnap.com/terms/)

@@ -1,109 +1,104 @@
-name: "🐛 Bug Report"
-description: "Report issues with window snapping, gestures, workspaces, automation, multi-display, or Settings UI"
-title: "[Bug]: "
+name: "🐛 Bug report · 报告问题"
+description: "Report snapping, gesture, display, performance, or installation problems · 分屏、手势、多屏、卡顿或安装异常"
+title: "[Bug] "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting a bug! Please include your environment details and clear reproduction steps below.
+        **Issues and attachments are public.** For orders, activation records, security, or privacy issues, email [support@gessnap.com](mailto:support@gessnap.com). Omit license keys, order IDs, and full backups.
+        **问题和附件会公开。** 订单、激活记录、安全或隐私问题请私下发邮件至 [support@gessnap.com](mailto:support@gessnap.com)。请勿上传密钥、订单号或完整备份。
   - type: textarea
     id: summary
     attributes:
-      label: Description & Steps to Reproduce
-      description: Describe what went wrong and how to reproduce it reliably.
+      label: "Steps to reproduce · 复现步骤"
+      description: "Include the app name, trigger, and how often it happens. · 请写明目标应用、触发方式和出现频率。"
       placeholder: |
-        1. Open Safari and Finder...
-        2. Hold the trigger key and drag a window / draw a ← gesture...
-        3. Observe...
+        1. Select a two-column layout on an external display. · 给外接显示器选择左右两栏布局。
+        2. Hold the trigger key and drag a Finder window to the left. · 按住触发键，把访达窗口拖到左侧。
+        3. Release when the zone lights up. · 分区高亮后松开。
     validations:
       required: true
   - type: textarea
     id: expected_actual
     attributes:
-      label: Expected vs Actual Behavior
+      label: "Expected and actual results · 预期和实际结果"
       placeholder: |
-        Expected: ...
-        Actual: ...
+        Expected · 预期
+        Actual · 实际
     validations:
       required: true
   - type: input
     id: gessnap_version
     attributes:
-      label: GesSnap Version & Build
-      description: For example `0.1.0 (77)`
-      placeholder: "0.1.0 (77)"
+      label: "GesSnap version and build · 版本和构建号"
+      description: "Settings → General → Updates · 设置 → 通用 → 软件更新"
+      placeholder: "0.1.0 (Build 96)"
     validations:
       required: true
   - type: input
     id: macos_version
     attributes:
-      label: macOS Version
+      label: "macOS version · 系统版本"
       placeholder: "macOS 15.4"
     validations:
       required: true
   - type: dropdown
     id: chip
     attributes:
-      label: Mac Chip Architecture
+      label: "Mac chip · 芯片"
       options:
-        - "Apple Silicon (M-series)"
+        - "Apple silicon · Apple 芯片"
         - "Intel"
+        - "Not sure · 不确定"
     validations:
       required: true
   - type: dropdown
     id: accessibility
     attributes:
-      label: Accessibility Permission Status
+      label: "Accessibility access · 辅助功能权限"
       options:
-        - "Granted"
-        - "Not granted or re-prompted"
-        - "Not sure"
+        - "Granted · 已授权"
+        - "Not granted · 未授权"
+        - "Asked again after an update · 更新后再次提示"
+        - "Not sure · 不确定"
     validations:
       required: true
   - type: dropdown
-    id: displays
-    attributes:
-      label: Display Setup
-      options:
-        - "Single display (MacBook built-in / notch / standard)"
-        - "Multi-display (laptop + external monitor)"
-        - "Multiple external monitors"
-    validations:
-      required: false
-  - type: dropdown
     id: area
     attributes:
-      label: Related Area
+      label: "Affected feature · 相关功能"
       options:
-        - "Mouse Gestures"
-        - "Trackpad & Magic Mouse"
-        - "Drag Snapping & Layout Editor"
-        - "Hotkeys / Hot Corners"
-        - "Workspaces & Action Sequences"
-        - "Multi-display"
-        - "Empty Desktop Cleanup"
-        - "Pro License & Activation"
-        - "Installation & Permissions"
-        - "Settings UI / Localization"
-        - "Performance / Stutter"
-        - "Other"
-    validations:
-      required: false
+        - "Drag snapping and layouts · 拖动吸附与布局"
+        - "Mouse gestures · 鼠标手势"
+        - "Trackpad gestures · 触控板手势"
+        - "App exclusions · 应用排除"
+        - "Shortcuts · 快捷键"
+        - "External displays and workspaces · 外接显示器与工作区"
+        - "Action sequences · 动作序列"
+        - "Settings, language, and backups · 设置、语言与备份"
+        - "Installation and permissions · 安装与权限"
+        - "Performance or crashes · 卡顿或崩溃"
+        - "Other · 其他"
   - type: dropdown
     id: input_device
     attributes:
-      label: Input Device
+      label: "Input device · 输入设备"
       options:
-        - "Standard Mouse"
-        - "Built-in Trackpad"
-        - "Magic Trackpad"
-        - "Magic Mouse"
-        - "Keyboard Only / Other"
-    validations:
-      required: false
+        - "Mouse · 普通鼠标"
+        - "Built-in trackpad · 内建触控板"
+        - "External trackpad · 外接触控板"
+        - "Keyboard · 键盘"
+        - "Other · 其他"
+  - type: textarea
+    id: context
+    attributes:
+      label: "Gesture or display details · 手势或显示器细节"
+      description: |
+        For gestures, include the button or finger count, direction, and whether dots appeared. For displays, include the arrangement, target screen, and any recent reconnection.
+        手势问题请注明按键或手指数量、方向和有无点阵。多屏问题请描述屏幕排列、目标屏幕，以及是否刚拔插过显示器。
   - type: textarea
     id: attachments
     attributes:
-      label: Screenshots, Screen Recording, or Notes
-      description: You can drag and drop screenshots or short clips directly here. Mention target app names (e.g., Chrome, VS Code, Finder) if relevant. Issues are public — please blur or avoid sharing sensitive personal information.
+      label: "Optional screenshots or short recording · 截图或短录屏（可选）"
+      description: "Hide names, window titles, paths, and private URLs. · 请遮挡姓名、窗口标题、文件路径和私人网址。"

@@ -1,43 +1,44 @@
-name: "💡 Feature Request"
-description: "Suggest a new workflow, snapping interaction, gesture, or automation rule"
-title: "[Feature]: "
+name: "💡 Feature request · 功能建议"
+description: "Describe a workflow you want to improve · 描述希望改善的操作"
+title: "[Feature] "
 labels: ["enhancement"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public issue.** Use sample app and window names. Leave out keys, private links, and order details.
+        **内容将公开。** 请用示例应用和窗口名称，避免贴出密钥、私人链接或订单信息。
   - type: textarea
     id: problem
     attributes:
-      label: Use Case & Problem
-      description: Describe your Mac window workflow and which step feels slow or awkward today.
+      label: "What are you trying to do? · 你想完成什么操作？"
+      description: "Describe the current steps and where you lose time. · 说明当前操作步骤和最不方便的地方。"
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: Proposed Solution
-      description: Describe the ideal behavior, trigger, or configuration option.
+      label: "How should it work? · 希望如何操作？"
+      description: "Give an example of a trigger and the result you want. · 举例说明触发条件和希望看到的结果。"
     validations:
       required: true
   - type: dropdown
     id: module
     attributes:
-      label: Related Area
+      label: "Related feature · 相关功能"
       options:
-        - "Mouse Gestures"
-        - "Trackpad & Magic Mouse"
-        - "Drag Snapping & Layout Editor"
-        - "Hotkeys"
-        - "Hot Corners"
-        - "Multi-display & Workspaces"
-        - "Action Sequences & Script Library"
-        - "Scrolling"
-        - "Empty Desktop Cleanup"
-        - "Other"
-    validations:
-      required: true
+        - "Window snapping and layouts · 分屏与布局"
+        - "Mouse gestures · 鼠标手势"
+        - "Trackpad gestures · 触控板手势"
+        - "Shortcuts and exclusions · 快捷键与应用排除"
+        - "Displays and workspaces · 显示器与工作区"
+        - "Action sequences · 动作序列"
+        - "Settings and backups · 设置与备份"
+        - "Other · 其他"
   - type: dropdown
     id: beta
     attributes:
-      label: Willing to test preview builds?
+      label: "Interested in trying a preview? · 是否愿意试用预览版？"
       options:
-        - "Yes"
-        - "Release only"
+        - "Yes · 愿意"
+        - "Release only · 只用正式版"
