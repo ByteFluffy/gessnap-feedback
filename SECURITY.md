@@ -1,15 +1,17 @@
-# Security Policy
+# Security and privacy reports · 安全与隐私问题
 
-GesSnap is closed-source macOS software. We take security and user privacy seriously.
+## English
 
-## Reporting a Vulnerability
+Report suspected vulnerabilities, unexpected data exposure, or sensitive information in a release privately to [support@gessnap.com](mailto:support@gessnap.com). Keep the details out of public issues and comments.
 
-Please **do not** disclose security vulnerabilities or privacy issues in public GitHub Issues.
+Include the version and build from **Settings → General → Updates**, your macOS version, and a short description of what happened and who could be affected. If possible, describe how to reproduce the issue with sample data. Redact personal information and omit passwords, license keys, and full configuration files.
 
-Instead, send a private report to [support@gessnap.com](mailto:support@gessnap.com) with:
+[Privacy policy](https://gessnap.com/en/privacy/) · [General support](README.md)
 
-- The affected GesSnap version and build number (e.g. `0.1.0 (77)`)
-- Your macOS version and Mac architecture (`Apple Silicon` / `Intel`)
-- Clear steps to reproduce the issue and any relevant details
+## 简体中文
 
-For information on how GesSnap handles macOS permissions and local data, see our [Privacy Policy](https://gessnap.com/en/privacy/).
+如果发现疑似漏洞、意外的数据泄露或安装包里含有敏感信息，请私下发送邮件至 [support@gessnap.com](mailto:support@gessnap.com)，避免在公开问题和评论里披露细节。
+
+请提供「设置 → 通用 → 软件更新」里的版本和构建号、macOS 版本、出现的情况及可能影响的范围。尽量用示例数据说明复现步骤。请遮挡个人信息，邮件中也无需附上密码、许可密钥或完整配置文件。
+
+[隐私政策](https://gessnap.com/privacy/) · [一般问题反馈](README.zh-CN.md)

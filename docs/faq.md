@@ -1,0 +1,51 @@
+# GesSnap FAQ — Mac window snapping, gestures, and licenses
+
+[简体中文](faq.zh-CN.md) · [User guide](guide.md) · [Feedback](../README.md)
+
+These answers cover [GesSnap 0.1.0 (Build 96)](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build96). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
+
+## Why is drag snapping not working on my Mac?
+
+Try a resizable Finder window first. Check **General → Drag snapping** for a required trigger key and **Layouts & Desktops** for the layout assigned to that screen. Drag the title bar until a zone lights up, then release.
+
+If no app responds, check GesSnap under **System Settings → Privacy & Security → Accessibility**. After an update, make sure access is enabled for the copy you launched, then reopen GesSnap. If only one app fails, check **App Exclusions**. Some windows enforce a minimum size or block resizing. See [setup and permissions](https://gessnap.com/en/guide/).
+
+## Why does a trackpad gesture also switch desktops?
+
+macOS and GesSnap can both respond to the same swipe. Compare your rule with **System Settings → Trackpad → More Gestures**. Try another finger count or direction in GesSnap, and wait for the dots before swiping. See the [Mac trackpad gesture guide](https://gessnap.com/en/guide/mac-trackpad-gestures/).
+
+## Why does my mouse gesture work in only one app?
+
+In **Gestures → Mouse**, check the button, modifiers, and whether the rule is global or app-specific. Check **App Exclusions** and the rule’s target window. A gesture can act on the window under the pointer even when another app is active. See [how to set up a mouse gesture](guide.md#set-up-a-mouse-gesture).
+
+## Why did my external display layout change without moving windows?
+
+Selecting a layout assigns zones to that screen. Click **Arrange Windows** to move existing windows. After reconnecting a display, check the selected screen and its layout before arranging again. A Mac with two monitors still uses just one activation. See [multi-display workflows](https://gessnap.com/en/workflows/).
+
+## What is the difference between a layout and a workspace?
+
+A layout divides one screen into zones. A workspace can save a group of display layouts or a snapshot of recognizable windows. A snapshot needs the windows to be open and uniquely identifiable. App bindings can launch an app when configured to do so. Save your documents separately.
+
+## Which features are free?
+
+| Task | Free | Personal License adds |
+| --- | --- | --- |
+| Arrange windows | Seven editable built-in layouts, one additional custom layout, and unlimited displays | Unlimited custom layouts, app and window-title bindings |
+| Use gestures | Unlimited global mouse and trackpad rules, including opening multiple apps, files, or URLs in one action | Per-app rules, applying a workspace, and sequences of up to eight steps |
+| Manage multiple screens | Assign layouts per display and arrange open windows | Named workspaces, window snapshots, automatic switching by display combination, and workspace package import/export |
+
+You can also send shortcuts, choose menu items, and set a custom window position with a free gesture rule. Global shortcuts, app exclusions, appearance settings, the notch quick strip, manual empty-desktop cleanup, and full local backup and restore are free. A shortcut still needs access to the action it calls. Adding layouts through a separate import or merge counts toward the free limit. A backup does not transfer a license or enable cloud sync.
+
+## What happens when I click a lock?
+
+You can view prices, enter an existing key, or cancel. Viewing prices opens the website. After activation, return to the draft and repeat the action when ready.
+
+## Which Personal License do I need?
+
+Choose the number of Macs you personally use at the same time. The one-, two-, and three-Mac options include the same features. The one-time purchase includes 1.x updates. See [prices by Mac count](https://gessnap.com/en/pricing/) and [purchase terms](https://gessnap.com/en/terms/).
+
+## How do I unlink my old Mac and activate a new one?
+
+On the old Mac, open **Settings → General → GesSnap Personal License → Unlink This Mac**. After confirmation, use **Activate License** in the menu bar on the new Mac. If you need the key again, check your Creem purchase email or Afdian private messages.
+
+If the old Mac is inaccessible or you need more activations, use [license recovery](https://gessnap.com/en/pricing/#license-recovery) or email [support@gessnap.com](mailto:support@gessnap.com) with your order ID. Buying again creates a separate license. Never post your key, receipt, or order details in a public issue.

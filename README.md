@@ -1,40 +1,35 @@
-# GesSnap Feedback
+# GesSnap for Mac — window management and gesture support
 
-Welcome to the official public feedback repository for **GesSnap**, a native macOS window management and mouse/trackpad gesture utility. Use GitHub Issues to report bugs, share performance findings, or suggest new features.
+**English** · [简体中文](README.zh-CN.md)
 
-> [!NOTE]
-> GesSnap is closed-source software. This repository is used strictly for public releases, issue tracking, and user feedback.
+GesSnap is a Mac window manager for drag snapping, mouse gestures, and trackpad gestures. Assign a different layout to each external display, then move one window or arrange several at once. This repository hosts releases, user guides, and public feedback for the closed-source app.
 
-## Quick Links
+**[Download GesSnap for Mac on GitHub](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)** · [v0.1.0 (Build 96) release notes](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build96)
 
-| Resource | Link |
-| :--- | :--- |
-| 🌐 **Official Website** | [gessnap.com](https://gessnap.com) |
-| 📦 **Download & Releases** | [Download GesSnap](https://gessnap.com/en/download/) · [Latest GitHub Release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest) |
-| 📖 **Setup & Permissions** | [Setup & Permissions Guide](https://gessnap.com/en/guide/) |
-| 📝 **Changelog** | [Release Notes](https://gessnap.com/en/changelog/) |
-| 🐛 **Report a Bug** | [New Bug Report](https://github.com/ByteFluffy/gessnap-feedback/issues/new?template=bug_report.yml) |
-| 💡 **Request a Feature** | [New Feature Request](https://github.com/ByteFluffy/gessnap-feedback/issues/new?template=feature_request.yml) |
-| ❓ **Ask a Question** | [Usage Question](https://github.com/ByteFluffy/gessnap-feedback/issues/new?template=question.yml) |
-| 📧 **Email Support** | [support@gessnap.com](mailto:support@gessnap.com) |
+Build 96 is a universal app for **macOS 13 or later** on Apple silicon and Intel. It uses ad hoc signing and has not been notarized by Apple. See [installation and permissions](https://gessnap.com/en/guide/) for first-launch prompts.
 
-## Quick Troubleshooting
+## How do I snap windows on a Mac?
 
-- **First launch ("damaged" or "unidentified developer")**: Early builds use ad-hoc signing (not notarized yet). Open GesSnap via **System Settings → Privacy & Security → Open Anyway**, or run `xattr -cr /Applications/GesSnap.app` in Terminal. See the [Setup & Permissions Guide](https://gessnap.com/en/guide/) for step-by-step instructions.
-- **Gestures or snapping stop working after an update**: Remove or toggle off GesSnap in **System Settings → Privacy & Security → Accessibility**, re-add or re-enable it, and relaunch GesSnap.
+Choose a display and a layout under **Settings → Layouts & Desktops**. To move one window, hold the trigger key shown in **General → Drag snapping** if required, then drag the title bar into a highlighted zone. To move existing windows together, choose **Arrange Windows**.
 
-## Before Opening an Issue
+- [User guide](docs/guide.md) — set up mouse and trackpad gestures, shortcuts, display layouts, and backups.
+- [Troubleshooting and license FAQ](docs/faq.md) — fix drag snapping, resolve trackpad conflicts, or transfer a license to a new Mac.
+- [Multi-display workflows](https://gessnap.com/en/workflows/) — examples for arranging apps across screens.
 
-1. **Search existing issues first**: Check whether a similar bug or request has already been filed, and add a reaction (👍) or extra context there.
-2. **Keep one topic per issue**: Avoid mixing unrelated bugs or feature requests in a single thread.
-3. **Include basic environment details**:
-   - GesSnap version and build number (for example, `0.1.0 (77)`, shown at the bottom of the Settings sidebar or in App Info)
-   - macOS version and Mac chip (`Apple Silicon` / `Intel`)
-   - Accessibility permission status and display setup (single built-in display / notch / multi-display)
-   - Screenshots or a short screen recording for window snapping, workspace, or gesture issues (issues are public — please blur or remove sensitive information)
+## Get help
 
-## Privacy, Terms & Security
+[Search existing issues](https://github.com/ByteFluffy/gessnap-feedback/issues) first. If someone has reported the same problem, add your build number and any new details there. English and Chinese are both welcome.
 
-- [Privacy Policy](https://gessnap.com/en/privacy/)
-- [Terms of Use & Refunds](https://gessnap.com/en/terms/)
-- [Security Policy](./SECURITY.md) — please report security or privacy vulnerabilities privately to [support@gessnap.com](mailto:support@gessnap.com) instead of opening a public issue.
+| What you need | Where to go |
+| --- | --- |
+| Something broke or feels slow | [Report a bug](https://github.com/ByteFluffy/gessnap-feedback/issues/new?template=bug_report.yml) |
+| Help with a setting or workflow | [Ask a question](https://github.com/ByteFluffy/gessnap-feedback/issues/new?template=question.yml) |
+| A change to how GesSnap works | [Suggest a feature](https://github.com/ByteFluffy/gessnap-feedback/issues/new?template=feature_request.yml) |
+| An order, lost key, or Mac you can no longer access | [Email support privately](mailto:support@gessnap.com) |
+| A security or privacy issue | [Report it privately](SECURITY.md) |
+
+For bugs, include the build shown in **Settings → General → Updates**, your macOS version, the affected app, and the shortest steps that reproduce the problem. For gestures, mention the device and trigger. For multiple displays, say which screen you expected the window to move to.
+
+**Issues and attachments are public.** Remove names, window titles, file paths, and private URLs from screenshots. Keep license keys, receipts, order IDs, and full configuration files out of issues.
+
+[Website](https://gessnap.com/en/) · [Privacy policy](https://gessnap.com/en/privacy/) · [Terms and refunds](https://gessnap.com/en/terms/)
