@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "version": "0.1.0",
+    "build": 98,
+    "date": "2026-12-14",
+    "notes": {
+      "zh": {
+        "title": "在 GesSnap 里查看版本记录",
+        "points": [
+          "新增 · 打开「设置 → 通用 → 软件更新」，点「版本记录」即可回顾历次更新，并查看当前安装的版本。",
+          "新增 · 检查更新时，可以先在更新窗口里阅读新版说明，再决定是否安装。",
+          "优化 · 版本记录和更新说明会跟随 GesSnap 的中英文设置。"
+        ]
+      },
+      "en": {
+        "title": "View release history in GesSnap",
+        "points": [
+          "New · Open Settings → General → Updates and choose Release History to browse past changes and find your installed version.",
+          "New · Read what’s new in the update window before deciding whether to install.",
+          "Improved · Release history and update notes follow your language selection in GesSnap."
+        ]
+      }
+    }
+  }
+]
