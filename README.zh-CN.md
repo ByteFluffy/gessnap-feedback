@@ -4,9 +4,9 @@
 
 GesSnap 是一款 Mac 窗口管理工具，支持拖拽分屏、鼠标手势和触控板手势。你可以给每台外接显示器单独选布局，移动一个窗口或一次排列多个窗口。这里提供安装包、使用指南和公开反馈渠道。GesSnap 是闭源软件。
 
-**[从 GitHub 下载最新版 GesSnap](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)** · [v0.1.0（Build 97）发布说明](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build97)
+**[从 GitHub 下载最新版 GesSnap](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)** · [版本记录](https://gessnap.com/changelog/)
 
-Build 97 是适用于 **macOS 13 及以上版本**的通用安装包，支持 Apple 芯片和 Intel Mac。应用使用临时签名（ad hoc），尚未通过 Apple 公证。首次打开遇到提示时，请参考[安装与权限指南](https://gessnap.com/guide/)。
+GesSnap 是适用于 **macOS 13 及以上版本**的通用安装包，支持 Apple 芯片和 Intel Mac。应用使用临时签名（ad hoc），尚未通过 Apple 公证。首次打开遇到提示时，请参考[安装与权限指南](https://gessnap.com/guide/)。
 
 ## Mac 怎么拖拽分屏？
 

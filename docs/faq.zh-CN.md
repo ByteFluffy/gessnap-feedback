@@ -2,7 +2,7 @@
 
 [English](faq.md) · [用户指南](guide.zh-CN.md) · [反馈入口](../README.zh-CN.md)
 
-以下说明适用于 [GesSnap 0.1.0（Build 97）](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build97)。如果界面不同，请在「设置 → 通用 → 软件更新」查看构建号，并与 [GitHub 最新发布页](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)核对。
+以下说明适用于 [GesSnap 0.1.0（Build 98）](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build98)。如果界面不同，请在「设置 → 通用 → 软件更新」查看构建号，并与 [GitHub 最新发布页](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)核对。
 
 ## Mac 拖拽分屏没反应怎么办？
 
