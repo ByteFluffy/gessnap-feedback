@@ -2,12 +2,12 @@
 
 [English](guide.md) · [常见问题](faq.zh-CN.md) · [反馈入口](../README.zh-CN.md)
 
-本指南适用于 **GesSnap 0.1.0（Build 97）**。打开「设置 → 通用 → 软件更新」可以查看构建号。较早版本的手势设置可能不同。
+本指南适用于 **GesSnap 0.1.0（Build 98）**。打开「设置 → 通用 → 软件更新」可以查看构建号。点「版本记录」可以回顾历次更新，列表会标出当前版本。较早版本的手势设置可能不同。
 
 ## 安装 GesSnap 并开启辅助功能
 
-1. [从 GitHub 下载最新 DMG](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)。Build 97 支持 macOS 13 及以上版本，适用于 Apple 芯片和 Intel Mac。打开磁盘映像，把 GesSnap 拖入「应用程序」。
-2. 从「应用程序」启动 GesSnap。Build 97 采用临时签名（ad hoc），尚未通过 Apple 公证。如果 macOS 阻止首次打开，请在[安装与权限指南](https://gessnap.com/guide/)里核对具体提示。如果提示文件已损坏，请从发布页重新下载。
+1. [从 GitHub 下载最新 DMG](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)。Build 98 支持 macOS 13 及以上版本，适用于 Apple 芯片和 Intel Mac。打开磁盘映像，把 GesSnap 拖入「应用程序」。
+2. 从「应用程序」启动 GesSnap。Build 98 采用临时签名（ad hoc），尚未通过 Apple 公证。如果 macOS 阻止首次打开，请在[安装与权限指南](https://gessnap.com/guide/)里核对具体提示。如果提示文件已损坏，请从发布页重新下载。
 3. 打开「系统设置 → 隐私与安全性 → 辅助功能」，允许 GesSnap 调整窗口位置和大小。如果授权后没有生效，请退出并重新打开 GesSnap。
 4. 点击菜单栏中的 GesSnap 图标，打开「设置」。要重新练习，可以在「通用」里点「打开新手引导」。
 
