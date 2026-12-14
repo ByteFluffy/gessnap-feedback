@@ -2,7 +2,7 @@
 
 [简体中文](faq.zh-CN.md) · [User guide](guide.md) · [Feedback](../README.md)
 
-These answers cover [GesSnap 0.1.0 (Build 96)](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build96). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
+These answers cover [GesSnap 0.1.0 (Build 97)](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build97). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
 
 ## Why is drag snapping not working on my Mac?
 
