@@ -4,9 +4,9 @@
 
 GesSnap is a Mac window manager for drag snapping, mouse gestures, and trackpad gestures. Assign a different layout to each external display, then move one window or arrange several at once. This repository hosts releases, user guides, and public feedback for the closed-source app.
 
-**[Download GesSnap for Mac on GitHub](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)** · [v0.1.0 (Build 96) release notes](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build96)
+**[Download GesSnap for Mac on GitHub](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)** · [v0.1.0 (Build 97) release notes](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build97)
 
-Build 96 is a universal app for **macOS 13 or later** on Apple silicon and Intel. It uses ad hoc signing and has not been notarized by Apple. See [installation and permissions](https://gessnap.com/en/guide/) for first-launch prompts.
+Build 97 is a universal app for **macOS 13 or later** on Apple silicon and Intel. It uses ad hoc signing and has not been notarized by Apple. See [installation and permissions](https://gessnap.com/en/guide/) for first-launch prompts.
 
 ## How do I snap windows on a Mac?
 

@@ -2,12 +2,12 @@
 
 [English](guide.md) · [常见问题](faq.zh-CN.md) · [反馈入口](../README.zh-CN.md)
 
-本指南适用于 **GesSnap 0.1.0（Build 96）**。打开「设置 → 通用 → 软件更新」可以查看构建号。较早版本的手势设置可能不同。
+本指南适用于 **GesSnap 0.1.0（Build 97）**。打开「设置 → 通用 → 软件更新」可以查看构建号。较早版本的手势设置可能不同。
 
 ## 安装 GesSnap 并开启辅助功能
 
-1. [从 GitHub 下载最新 DMG](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)。Build 96 支持 macOS 13 及以上版本，适用于 Apple 芯片和 Intel Mac。打开磁盘映像，把 GesSnap 拖入「应用程序」。
-2. 从「应用程序」启动 GesSnap。Build 96 采用临时签名（ad hoc），尚未通过 Apple 公证。如果 macOS 阻止首次打开，请在[安装与权限指南](https://gessnap.com/guide/)里核对具体提示。如果提示文件已损坏，请从发布页重新下载。
+1. [从 GitHub 下载最新 DMG](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)。Build 97 支持 macOS 13 及以上版本，适用于 Apple 芯片和 Intel Mac。打开磁盘映像，把 GesSnap 拖入「应用程序」。
+2. 从「应用程序」启动 GesSnap。Build 97 采用临时签名（ad hoc），尚未通过 Apple 公证。如果 macOS 阻止首次打开，请在[安装与权限指南](https://gessnap.com/guide/)里核对具体提示。如果提示文件已损坏，请从发布页重新下载。
 3. 打开「系统设置 → 隐私与安全性 → 辅助功能」，允许 GesSnap 调整窗口位置和大小。如果授权后没有生效，请退出并重新打开 GesSnap。
 4. 点击菜单栏中的 GesSnap 图标，打开「设置」。要重新练习，可以在「通用」里点「打开新手引导」。
 
@@ -25,7 +25,7 @@
 
 ## 触控板点阵怎么用？
 
-在「手势 → 触控板」中启用设备，选一条滑动或自绘规则。以双指规则为例，把两根手指轻放在触控板上，**等点阵出现后**再滑动或绘制，抬手执行。可以在触控板选项里调整停留时间和滑动灵敏度。
+在「手势 → 触控板」中启用设备，选一条滑动或自绘规则。以双指规则为例，把两根手指轻放在触控板上，**等点阵出现后**再滑动或绘制，抬手执行。可以在触控板选项里调整停留时间和滑动灵敏度。停留时间可在 150 至 1,000 毫秒之间按 50 毫秒调整。
 
 要移动窗口，请先把指针放到可移动的窗口上。要打开应用，可以在空桌面试用全局规则。如果 macOS 也跟着切换桌面，请查看[触控板手势冲突排查](faq.zh-CN.md#触控板手势与系统切换桌面冲突怎么办)。
 
