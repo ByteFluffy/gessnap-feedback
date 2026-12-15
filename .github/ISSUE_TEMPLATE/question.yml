@@ -9,6 +9,13 @@ body:
         Check the [FAQ](https://github.com/ByteFluffy/gessnap-feedback/blob/main/docs/faq.md) or [常见问题](https://github.com/ByteFluffy/gessnap-feedback/blob/main/docs/faq.zh-CN.md) first.
         **This question will be public.** For orders, lost keys, or unlinking an inaccessible Mac, email [support@gessnap.com](mailto:support@gessnap.com). Do not post your key, receipt, or full configuration.
         **提问内容会公开。** 订单、找回密钥或旧 Mac 无法解绑等问题请私下联系 [support@gessnap.com](mailto:support@gessnap.com)。请勿贴出密钥、付款凭证或完整配置。
+  - type: dropdown
+    id: topic
+    attributes:
+      label: "Topic · 主题"
+      options:
+        - "Move and resize from anywhere · 自由拖窗与缩放"
+        - "Other · 其他"
   - type: textarea
     id: question
     attributes:
@@ -21,4 +28,4 @@ body:
     attributes:
       label: "GesSnap build and macOS version · GesSnap 构建号和系统版本"
       description: "Settings → General → Updates · 设置 → 通用 → 软件更新"
-      placeholder: "GesSnap 0.1.0 (Build 119), macOS 15.4"
+      placeholder: "GesSnap 0.1.0 (Build 126), macOS 15.4"

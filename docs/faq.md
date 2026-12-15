@@ -2,7 +2,11 @@
 
 [简体中文](faq.zh-CN.md) · [User guide](guide.md) · [Feedback](../README.md)
 
-These answers cover [GesSnap 0.1.0 (Build 119)](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build119). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
+These answers cover [GesSnap 0.1.0 (Build 126)](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build126). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
+
+## Why does the window return to its original position?
+
+Hold the modifiers until you release the mouse. Releasing a shortcut key first cancels the move or resize. If the window never moves, check the switch under General, Accessibility access and app exclusions. Try a regular Finder window outside full screen. Some windows have a fixed size. A two-finger tap cannot sustain a drag, so try a mouse for resizing.
 
 ## Why is drag snapping not working on my Mac?
 
@@ -39,6 +43,7 @@ A layout divides one screen into zones. A workspace can save a group of display 
 | Task | Free | Personal License adds |
 | --- | --- | --- |
 | Arrange windows | Seven editable built-in layouts, one additional custom layout, and unlimited displays | Unlimited custom layouts, app and window-title bindings |
+| Move and resize from anywhere | Move, resize, snap and customize keys | Same as Free |
 | Hot corners and screen edges | Global rules, app exclusions, dot grid and haptics | Different actions for each app |
 | Mouse wheel | Global speed, smoothness, direction, pause keys, and preview | Per-app speed, direction, and smoothing |
 | Use gestures | Unlimited global mouse and trackpad rules, including opening multiple apps, files, or URLs in one action | Per-app rules, applying a workspace, and sequences of up to eight steps |

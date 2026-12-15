@@ -8,6 +8,8 @@ GesSnap is a Mac window manager for drag snapping, mouse gestures, and trackpad 
 
 GesSnap is a universal app for **macOS 13 or later** on Apple silicon and Intel. It uses ad hoc signing and has not been notarized by Apple. See [installation and permissions](https://gessnap.com/en/guide/) for first-launch prompts.
 
+**New in Build 126 · [Move and resize from anywhere](docs/guide.md#move-and-resize-from-anywhere)**. Hold Option + Command inside a window. Left-drag to move or right-drag to resize. Free for everyone.
+
 **New in Build 119 · [Hot corners and screen edges](docs/guide.md#adjust-volume-and-brightness-at-screen-edges)**. Scroll at the right edge for volume or the left edge for brightness. Global rules are free. A Personal License lets you change what an edge does in each app.
 
 **New in Build 111 · [Mouse wheel settings](docs/guide.md#customize-mouse-wheel-scrolling)**. Reverse the wheel while keeping trackpad scrolling unchanged. Global settings are free. A Personal License adds per-app controls.
