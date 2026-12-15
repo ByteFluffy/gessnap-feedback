@@ -1,6 +1,31 @@
 [
   {
     "version": "0.1.0",
+    "build": 126,
+    "date": "2026-12-15",
+    "notes": {
+      "zh": {
+        "title": "从窗口任意位置移动和缩放",
+        "points": [
+          "新增 · 在「通用 → 拖动吸附」开启「自由拖窗与缩放」。按住 Option + Command，在窗口内用左键拖动来移动，右键拖动来缩放。三项快捷键都可自定义，免费使用。",
+          "新增 · 移动前台窗口时加按 Shift 可预览分屏。先松鼠标保留结果，先松移动或缩放快捷键则恢复原状。",
+          "修复 · 窄窗口下的自定义规则按钮也会保留图标和文字。",
+          "优化 · 合并高频拖动事件，并在松开鼠标时处理最后一个位置。"
+        ]
+      },
+      "en": {
+        "title": "Move and resize windows from anywhere",
+        "points": [
+          "New · Enable Move and resize from anywhere under General → Drag snapping. Hold Option + Command and drag inside a window with the left button to move or the right button to resize. All three shortcuts are customizable and free.",
+          "New · Add Shift while moving the front window to preview a snap. Release the mouse first to keep the result, or release the move or resize keys first to restore the window.",
+          "Fixed · Custom rule buttons keep their icon and label in narrow windows.",
+          "Improved · GesSnap groups rapid drag events and applies the final pointer position on mouse release."
+        ]
+      }
+    }
+  },
+  {
+    "version": "0.1.0",
     "build": 119,
     "date": "2026-12-15",
     "notes": {
