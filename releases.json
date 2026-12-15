@@ -1,6 +1,29 @@
 [
   {
     "version": "0.1.0",
+    "build": 111,
+    "date": "2026-12-15",
+    "notes": {
+      "zh": {
+        "title": "单独调整鼠标滚轮，保留触控板的滚动习惯",
+        "points": [
+          "新增 · 在「设置 → 滚轮设置」开启平滑滚动，选择灵敏、均衡或柔和，调整 0.2 至 5 倍速度，分别反转垂直和水平方向。全局设置免费，默认关闭。",
+          "新增 · 在预览区滚动即可试用当前设置。按住暂停键可临时使用系统滚动，也可以录制自己的暂停键。",
+          "新增 · 使用个人许可可按应用设置滚轮。例如让浏览器平滑滚动，让编辑器保持系统手感。GesSnap 优先匹配指针所在的窗口。"
+        ]
+      },
+      "en": {
+        "title": "Tune your mouse wheel without changing trackpad scrolling",
+        "points": [
+          "New · In Settings → Scrolling, enable smooth scrolling, choose Quick, Balanced, or Soft, adjust speed from 0.2× to 5×, and reverse each axis independently. Global wheel settings are free and off by default.",
+          "New · Scroll in the preview to try your settings. Hold a pause key to temporarily use system scrolling, or record your own key combination.",
+          "New · With a Personal License, customize scrolling per app. Try smooth scrolling in your browser and system scrolling in your editor. GesSnap checks the window under the pointer first."
+        ]
+      }
+    }
+  },
+  {
+    "version": "0.1.0",
     "build": 98,
     "date": "2026-12-14",
     "notes": {
