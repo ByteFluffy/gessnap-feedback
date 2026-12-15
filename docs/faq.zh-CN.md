@@ -2,7 +2,11 @@
 
 [English](faq.md) · [用户指南](guide.zh-CN.md) · [反馈入口](../README.zh-CN.md)
 
-以下说明适用于 [GesSnap 0.1.0（Build 119）](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build119)。如果界面不同，请在「设置 → 通用 → 软件更新」查看构建号，并与 [GitHub 最新发布页](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)核对。
+以下说明适用于 [GesSnap 0.1.0（Build 126）](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build126)。如果界面不同，请在「设置 → 通用 → 软件更新」查看构建号，并与 [GitHub 最新发布页](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)核对。
+
+## 拖动后窗口为什么又回去了？
+
+按住快捷键直到松开鼠标。先松快捷键会撤销移动或缩放。若窗口始终不动，检查「通用」中的开关、辅助功能权限和应用排除。试试普通访达窗口，避开全屏或固定大小的窗口。触控板双指轻点无法持续拖动，缩放时请试用鼠标右键。
 
 ## Mac 拖拽分屏没反应怎么办？
 
@@ -39,6 +43,7 @@ macOS 和 GesSnap 可能同时响应同一个滑动手势。打开「系统设�
 | 操作 | 免费版 | 个人许可额外提供 |
 | --- | --- | --- |
 | 窗口分屏 | 可编辑 7 套内置布局，另建 1 套自定义布局，外接显示器不限数量 | 不限数量的自定义布局，按应用或窗口标题绑定分区 |
+| 自由拖窗与缩放 | 移动、缩放、加按分屏与改键 | 同免费版 |
 | 边角触发 | 全局规则、应用排除、点阵预览和触感反馈 | 可按应用单独设置操作 |
 | 鼠标滚轮 | 全局速度、平滑程度、方向、暂停键和预览 | 按应用单独设置速度、方向和平滑程度 |
 | 使用手势 | 普通鼠标和触控板的全局规则不限条数，一次动作可以打开多个应用、文件或网址 | 按应用设置规则，套用工作区，编排最多 8 步的动作序列 |

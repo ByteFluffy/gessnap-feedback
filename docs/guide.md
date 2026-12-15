@@ -2,12 +2,12 @@
 
 [简体中文](guide.zh-CN.md) · [FAQ](faq.md) · [Feedback](../README.md)
 
-This guide covers **GesSnap 0.1.0 (Build 119)**. Check **Settings → General → Updates** to find your build. Select **Release History** to browse past changes and see which version is installed. Earlier versions may show different gesture controls.
+This guide covers **GesSnap 0.1.0 (Build 126)**. Check **Settings → General → Updates** to find your build. Select **Release History** to browse past changes and see which version is installed. Earlier versions may show different gesture controls.
 
 ## Install GesSnap and enable Accessibility
 
-1. [Download the latest DMG from GitHub](https://github.com/ByteFluffy/gessnap-feedback/releases/latest). Build 119 supports macOS 13 or later on Apple silicon and Intel. Open the disk image and drag GesSnap into **Applications**.
-2. Launch the copy in **Applications**. Build 119 is ad hoc signed and has not been notarized by Apple. If macOS blocks it, check the [first-launch guide](https://gessnap.com/en/guide/) for your specific message. If the file appears damaged, get a fresh copy from the release page.
+1. [Download the latest DMG from GitHub](https://github.com/ByteFluffy/gessnap-feedback/releases/latest). Build 126 supports macOS 13 or later on Apple silicon and Intel. Open the disk image and drag GesSnap into **Applications**.
+2. Launch the copy in **Applications**. Build 126 is ad hoc signed and has not been notarized by Apple. If macOS blocks it, check the [first-launch guide](https://gessnap.com/en/guide/) for your specific message. If the file appears damaged, get a fresh copy from the release page.
 3. In **System Settings → Privacy & Security → Accessibility**, enable GesSnap so it can move and resize windows. Relaunch GesSnap if the change does not take effect.
 4. Click the GesSnap icon in the menu bar and open **Settings**. To repeat the introductory exercise, choose **Welcome Guide** under **General**.
 
@@ -22,6 +22,14 @@ To move several existing windows, choose **Arrange Windows** for that display. S
 ## Set up a mouse gesture
 
 Open **Gestures → Mouse** and enable the device. Try a gesture under **Presets** first. For a new rule, select **Custom → Global Rules → Add Rule**. Pick an unused stroke, assign **Left half**, check the target window, and save. Over a resizable Finder window, hold the mouse button shown in the rule, draw the stroke, then release.
+
+## Move and resize from anywhere
+
+1. Turn on **Settings → General → Drag snapping → Move and resize from anywhere**. It is free and off by default. Try a resizable Finder window.
+2. Hold Option + Command and left-drag inside the window. Release the mouse first to keep the new position. To resize, right-drag near the corner you want to move.
+3. While moving the front window, add Shift and release the mouse over a highlighted zone. Release just Shift to keep moving freely. Release a move or resize key first, or press Esc, to restore the original position and size.
+
+Click a shortcut field to change it. Snapping needs at least one extra modifier. Resetting the three fields leaves the separate title-bar drag trigger alone. You can press and drag on a trackpad. Resizing needs a device that can sustain a secondary-button drag. For conflicts, change the keys, exclude the app from window snapping under App exclusions, or turn the feature off.
 
 ## Adjust volume and brightness at screen edges
 
