@@ -21,4 +21,4 @@ body:
     attributes:
       label: "GesSnap build and macOS version · GesSnap 构建号和系统版本"
       description: "Settings → General → Updates · 设置 → 通用 → 软件更新"
-      placeholder: "GesSnap 0.1.0 (Build 111), macOS 15.4"
+      placeholder: "GesSnap 0.1.0 (Build 119), macOS 15.4"

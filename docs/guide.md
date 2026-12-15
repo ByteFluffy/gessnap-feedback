@@ -2,12 +2,12 @@
 
 [简体中文](guide.zh-CN.md) · [FAQ](faq.md) · [Feedback](../README.md)
 
-This guide covers **GesSnap 0.1.0 (Build 111)**. Check **Settings → General → Updates** to find your build. Select **Release History** to browse past changes and see which version is installed. Earlier versions may show different gesture controls.
+This guide covers **GesSnap 0.1.0 (Build 119)**. Check **Settings → General → Updates** to find your build. Select **Release History** to browse past changes and see which version is installed. Earlier versions may show different gesture controls.
 
 ## Install GesSnap and enable Accessibility
 
-1. [Download the latest DMG from GitHub](https://github.com/ByteFluffy/gessnap-feedback/releases/latest). Build 111 supports macOS 13 or later on Apple silicon and Intel. Open the disk image and drag GesSnap into **Applications**.
-2. Launch the copy in **Applications**. Build 111 is ad hoc signed and has not been notarized by Apple. If macOS blocks it, check the [first-launch guide](https://gessnap.com/en/guide/) for your specific message. If the file appears damaged, get a fresh copy from the release page.
+1. [Download the latest DMG from GitHub](https://github.com/ByteFluffy/gessnap-feedback/releases/latest). Build 119 supports macOS 13 or later on Apple silicon and Intel. Open the disk image and drag GesSnap into **Applications**.
+2. Launch the copy in **Applications**. Build 119 is ad hoc signed and has not been notarized by Apple. If macOS blocks it, check the [first-launch guide](https://gessnap.com/en/guide/) for your specific message. If the file appears damaged, get a fresh copy from the release page.
 3. In **System Settings → Privacy & Security → Accessibility**, enable GesSnap so it can move and resize windows. Relaunch GesSnap if the change does not take effect.
 4. Click the GesSnap icon in the menu bar and open **Settings**. To repeat the introductory exercise, choose **Welcome Guide** under **General**.
 
@@ -22,6 +22,16 @@ To move several existing windows, choose **Arrange Windows** for that display. S
 ## Set up a mouse gesture
 
 Open **Gestures → Mouse** and enable the device. Try a gesture under **Presets** first. For a new rule, select **Custom → Global Rules → Add Rule**. Pick an unused stroke, assign **Left half**, check the target window, and save. Over a resizable Finder window, hold the mouse button shown in the rule, draw the stroke, then release.
+
+## Adjust volume and brightness at screen edges
+
+1. Go to **Settings → Gestures → Hot corners → Presets**. Turn on **Adjust volume**. The first preset you enable starts listening.
+2. Switch to a different app. Move to the middle of the right screen edge. When the dots light up, scroll up or down. Enable **Toggle mute** to mute or unmute with the middle mouse button in the same spot.
+3. Enable **Adjust brightness** for the middle of the left edge. Your display must support system brightness control.
+
+Under **Dot grid and haptics**, both switches start on. Change the preview delay from 0 to 500 ms. It defaults to 60 ms and never delays the action. Haptics require a compatible trackpad.
+
+**Custom** lets you assign a click, scroll or hover to a corner or one of three sections on each edge. Displays share the same rules. Keep shared edges clear for moving between displays. [Read the screen edge guide](https://gessnap.com/en/guide/mac-hot-corners/).
 
 ## Customize mouse wheel scrolling
 

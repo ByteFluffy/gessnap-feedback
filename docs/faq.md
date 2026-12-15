@@ -2,7 +2,7 @@
 
 [简体中文](faq.zh-CN.md) · [User guide](guide.md) · [Feedback](../README.md)
 
-These answers cover [GesSnap 0.1.0 (Build 111)](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build111). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
+These answers cover [GesSnap 0.1.0 (Build 119)](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build119). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
 
 ## Why is drag snapping not working on my Mac?
 
@@ -13,6 +13,10 @@ If no app responds, check GesSnap under **System Settings → Privacy & Security
 ## Why does a trackpad gesture also switch desktops?
 
 macOS and GesSnap can both respond to the same swipe. Compare your rule with **System Settings → Trackpad → More Gestures**. Try another finger count or direction in GesSnap, and wait for the dots before swiping. See the [Mac trackpad gesture guide](https://gessnap.com/en/guide/mac-trackpad-gestures/).
+
+## Why do the dots appear but the volume stays the same?
+
+Faint dots preview a nearby rule. Switch away from GesSnap, then move to the middle of the right edge until the dots light up. Check **Adjust volume**, Accessibility permission, app exclusions and any per-app rules. Try an outside edge, away from the boundary between screens.
 
 ## Why does the preview work but scrolling in an app stays the same?
 
@@ -35,6 +39,7 @@ A layout divides one screen into zones. A workspace can save a group of display 
 | Task | Free | Personal License adds |
 | --- | --- | --- |
 | Arrange windows | Seven editable built-in layouts, one additional custom layout, and unlimited displays | Unlimited custom layouts, app and window-title bindings |
+| Hot corners and screen edges | Global rules, app exclusions, dot grid and haptics | Different actions for each app |
 | Mouse wheel | Global speed, smoothness, direction, pause keys, and preview | Per-app speed, direction, and smoothing |
 | Use gestures | Unlimited global mouse and trackpad rules, including opening multiple apps, files, or URLs in one action | Per-app rules, applying a workspace, and sequences of up to eight steps |
 | Manage multiple screens | Assign layouts per display and arrange open windows | Named workspaces, window snapshots, automatic switching by display combination, and workspace package import/export |
