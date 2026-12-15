@@ -2,7 +2,7 @@
 
 [English](faq.md) · [用户指南](guide.zh-CN.md) · [反馈入口](../README.zh-CN.md)
 
-以下说明适用于 [GesSnap 0.1.0（Build 111）](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build111)。如果界面不同，请在「设置 → 通用 → 软件更新」查看构建号，并与 [GitHub 最新发布页](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)核对。
+以下说明适用于 [GesSnap 0.1.0（Build 119）](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build119)。如果界面不同，请在「设置 → 通用 → 软件更新」查看构建号，并与 [GitHub 最新发布页](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)核对。
 
 ## Mac 拖拽分屏没反应怎么办？
 
@@ -13,6 +13,10 @@
 ## 触控板手势与系统切换桌面冲突怎么办？
 
 macOS 和 GesSnap 可能同时响应同一个滑动手势。打开「系统设置 → 触控板 → 更多手势」查看系统占用的手势，尝试在 GesSnap 里换一个方向或改用不同数量的手指，等点阵出现后再滑动。参见 [Mac 触控板手势图解](https://gessnap.com/guide/mac-trackpad-gestures/)。
+
+## 为什么看见点阵却调不了音量？
+
+浅色点阵表示快到边缘了。切到其他应用，把指针推到屏幕右边缘中段，点阵高亮后再滚动。检查「调节音量」、辅助功能权限、应用排除和该应用的单独规则。多屏时请避开两块屏幕相接的位置。
 
 ## 为什么预览有效，应用里的滚轮却没变化？
 
@@ -35,6 +39,7 @@ macOS 和 GesSnap 可能同时响应同一个滑动手势。打开「系统设�
 | 操作 | 免费版 | 个人许可额外提供 |
 | --- | --- | --- |
 | 窗口分屏 | 可编辑 7 套内置布局，另建 1 套自定义布局，外接显示器不限数量 | 不限数量的自定义布局，按应用或窗口标题绑定分区 |
+| 边角触发 | 全局规则、应用排除、点阵预览和触感反馈 | 可按应用单独设置操作 |
 | 鼠标滚轮 | 全局速度、平滑程度、方向、暂停键和预览 | 按应用单独设置速度、方向和平滑程度 |
 | 使用手势 | 普通鼠标和触控板的全局规则不限条数，一次动作可以打开多个应用、文件或网址 | 按应用设置规则，套用工作区，编排最多 8 步的动作序列 |
 | 管理多屏 | 逐屏选择布局，排列已打开的窗口 | 命名工作区、窗口快照、按显示器组合自动切换、导入导出独立工作区包 |
