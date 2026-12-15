@@ -1,6 +1,31 @@
 [
   {
     "version": "0.1.0",
+    "build": 119,
+    "date": "2026-12-15",
+    "notes": {
+      "zh": {
+        "title": "在屏幕边缘滚动，调节音量和亮度",
+        "points": [
+          "新增 · 在「设置 → 手势 → 边角触发」开启常用规则。切到其他应用，在屏幕右边中段滚动调音量，在左边中段滚动调亮度。还可开启右边中段鼠标中键静音。亮度调节需要显示器支持。",
+          "新增 · 四角和四条边共 16 个位置，可用点击、滚动或停留触发操作。全局规则和应用排除免费，个人许可支持给不同应用设置不同操作。",
+          "新增 · 点阵预览和触感反馈默认开启，可分别关闭。指针靠近时显示点阵，贴边即高亮。触感反馈需要兼容的触控板。",
+          "优化 · 复用鼠标移动时的规则匹配结果，减少反复读取屏幕信息的次数。"
+        ]
+      },
+      "en": {
+        "title": "Scroll at the screen edges to adjust volume and brightness",
+        "points": [
+          "New · Choose presets in Settings → Gestures → Hot corners. Switch apps and scroll at the middle of the right edge for volume or the left edge for brightness. You can also enable middle-click mute on the right. Brightness requires a compatible display.",
+          "New · Assign a click, scroll or hover action to any of 16 spots along the screen edges and corners. Global rules and app exclusions are free. A Personal License lets you set different actions for each app.",
+          "New · The dot grid and haptic feedback are on by default. Turn either off independently. The dots light up when you reach an active edge. Haptics require a compatible trackpad.",
+          "Improved · GesSnap reuses rule matches as you move the pointer and checks display information less often."
+        ]
+      }
+    }
+  },
+  {
+    "version": "0.1.0",
     "build": 111,
     "date": "2026-12-15",
     "notes": {
