@@ -8,6 +8,8 @@ GesSnap is a Mac window manager for drag snapping, mouse gestures, and trackpad 
 
 GesSnap is a universal app for **macOS 13 or later** on Apple silicon and Intel. It uses ad hoc signing and has not been notarized by Apple. See [installation and permissions](https://gessnap.com/en/guide/) for first-launch prompts.
 
+**New in Build 111 · [Mouse wheel settings](docs/guide.md#customize-mouse-wheel-scrolling)**. Reverse the wheel while keeping trackpad scrolling unchanged. Global settings are free. A Personal License adds per-app controls.
+
 ## How do I snap windows on a Mac?
 
 Choose a display and a layout under **Settings → Layouts & Desktops**. To move one window, hold the trigger key shown in **General → Drag snapping** if required, then drag the title bar into a highlighted zone. To move existing windows together, choose **Arrange Windows**.

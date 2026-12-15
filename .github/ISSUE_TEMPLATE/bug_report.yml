@@ -33,7 +33,7 @@ body:
     attributes:
       label: "GesSnap version and build · 版本和构建号"
       description: "Settings → General → Updates · 设置 → 通用 → 软件更新"
-      placeholder: "0.1.0 (Build 96)"
+      placeholder: "0.1.0 (Build 111)"
     validations:
       required: true
   - type: input
@@ -71,6 +71,7 @@ body:
       options:
         - "Drag snapping and layouts · 拖动吸附与布局"
         - "Mouse gestures · 鼠标手势"
+        - "Mouse wheel scrolling · 滚轮设置"
         - "Trackpad gestures · 触控板手势"
         - "App exclusions · 应用排除"
         - "Shortcuts · 快捷键"
@@ -93,8 +94,10 @@ body:
   - type: textarea
     id: context
     attributes:
-      label: "Gesture or display details · 手势或显示器细节"
+      label: "Input or display details · 输入设备或显示器细节"
       description: |
+        For scrolling, include your mouse model, affected app, and how the preview differs from actual scrolling.
+        滚轮问题请注明鼠标型号、目标应用，以及预览与实际滚动的差异。
         For gestures, include the button or finger count, direction, and whether dots appeared. For displays, include the arrangement, target screen, and any recent reconnection.
         手势问题请注明按键或手指数量、方向和有无点阵。多屏问题请描述屏幕排列、目标屏幕，以及是否刚拔插过显示器。
   - type: textarea
