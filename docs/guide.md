@@ -2,14 +2,21 @@
 
 [简体中文](guide.zh-CN.md) · [FAQ](faq.md) · [Feedback](../README.md)
 
-This guide covers **GesSnap 0.1.0 (Build 126)**. Check **Settings → General → Updates** to find your build. Select **Release History** to browse past changes and see which version is installed. Earlier versions may show different gesture controls.
+This guide covers **GesSnap 0.1.0 (Build 131)**. Check **Settings → General → Updates** to find your build. Select **Release History** to browse past changes and see which version is installed. Earlier versions may show different gesture controls.
 
 ## Install GesSnap and enable Accessibility
 
-1. [Download the latest DMG from GitHub](https://github.com/ByteFluffy/gessnap-feedback/releases/latest). Build 126 supports macOS 13 or later on Apple silicon and Intel. Open the disk image and drag GesSnap into **Applications**.
-2. Launch the copy in **Applications**. Build 126 is ad hoc signed and has not been notarized by Apple. If macOS blocks it, check the [first-launch guide](https://gessnap.com/en/guide/) for your specific message. If the file appears damaged, get a fresh copy from the release page.
+1. [Download the latest DMG from GitHub](https://github.com/ByteFluffy/gessnap-feedback/releases/latest). Build 131 supports macOS 13 or later on Apple silicon and Intel. Open the disk image and drag GesSnap into **Applications**.
+2. Open GesSnap from **Applications**. Build 131 is signed with Developer ID and notarized by Apple. Choose **Open** if prompted.
 3. In **System Settings → Privacy & Security → Accessibility**, enable GesSnap so it can move and resize windows. Relaunch GesSnap if the change does not take effect.
 4. Click the GesSnap icon in the menu bar and open **Settings**. To repeat the introductory exercise, choose **Welcome Guide** under **General**.
+
+## Window workflows
+
+1. Activate a Personal License and enable Accessibility. Put a browser on the left and a notes window on the right. Click GesSnap in the menu bar and choose **Create Workflow from Current Windows**.
+2. Select both windows and click **Create Draft**. Under **Settings → Workflows**, drag one node onto another to swap their order. Check each display preview and the app that should receive focus.
+3. Name and save the workflow, then assign a shortcut or gesture. Move the windows and run it to check the result. A test run performs the actions.
+4. If a step fails, reconnect the required display or reopen the matching window. Resolve duplicate window titles before retrying. A workflow saves positions and sizes, not document contents.
 
 ## Snap one window or arrange an external display
 
