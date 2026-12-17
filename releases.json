@@ -1,6 +1,31 @@
 [
   {
     "version": "0.1.0",
+    "build": 131,
+    "date": "2026-12-17",
+    "notes": {
+      "zh": {
+        "title": "把当前窗口保存为工作流",
+        "points": [
+          "新增 · 个人许可用户可以从菜单栏选择当前窗口，生成工作流草稿，在画布上编排打开应用、恢复窗口排列和切换焦点等步骤。",
+          "新增 · 在各屏幕的缩略图中预览窗口位置，保存后绑定快捷键或手势。运行中可查看完成进度，遇到问题可按提示重试。",
+          "新增 · 鼠标示意图可选择设备支持的按键，也可以按住修饰键配合左键绘制手势。",
+          "修复 · 修复自定义手势录入时已绑定的手势可能抢先触发、右键轨迹无法使用的问题。"
+        ]
+      },
+      "en": {
+        "title": "Turn your current windows into a workflow",
+        "points": [
+          "New · With a Personal License, select windows from the menu bar to create a draft. Arrange steps on the canvas to open apps, restore window positions and switch focus.",
+          "New · Preview window positions on each display, then save and assign a shortcut or gesture. Follow progress as the workflow runs and retry if a step fails.",
+          "New · Pick a supported button on the mouse diagram or hold a modifier and draw with the left mouse button.",
+          "Fixed · Recording a custom gesture now pauses existing gesture bindings and accepts right-button strokes."
+        ]
+      }
+    }
+  },
+  {
+    "version": "0.1.0",
     "build": 126,
     "date": "2026-12-15",
     "notes": {
