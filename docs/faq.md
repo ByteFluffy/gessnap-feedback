@@ -2,7 +2,11 @@
 
 [简体中文](faq.zh-CN.md) · [User guide](guide.md) · [Feedback](../README.md)
 
-These answers cover [GesSnap 0.1.0 (Build 126)](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build126). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
+These answers cover [GesSnap 0.1.0 (Build 131)](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build131). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
+
+## Why can't I restore a workflow after upgrading?
+
+Workflows require a Personal License. Build 131 is the first Developer ID release. Check that Privacy & Security → Accessibility allows the copy of GesSnap in Applications. If only some windows are missing, check that the display is connected and that each target window is open with a distinct title. Retry after correcting the failed step. [Window workflows](guide.md#window-workflows)
 
 ## Why does the window return to its original position?
 
@@ -46,7 +50,7 @@ A layout divides one screen into zones. A workspace can save a group of display 
 | Move and resize from anywhere | Move, resize, snap and customize keys | Same as Free |
 | Hot corners and screen edges | Global rules, app exclusions, dot grid and haptics | Different actions for each app |
 | Mouse wheel | Global speed, smoothness, direction, pause keys, and preview | Per-app speed, direction, and smoothing |
-| Use gestures | Unlimited global mouse and trackpad rules, including opening multiple apps, files, or URLs in one action | Per-app rules, applying a workspace, and sequences of up to eight steps |
+| Use gestures | Unlimited global mouse and trackpad rules, including opening multiple apps, files, or URLs in one action | Per-app rules, applying a workspace, and visual workflows |
 | Manage multiple screens | Assign layouts per display and arrange open windows | Named workspaces, window snapshots, automatic switching by display combination, and workspace package import/export |
 
 You can also send shortcuts, choose menu items, and set a custom window position with a free gesture rule. Global shortcuts, app exclusions, appearance settings, the notch quick strip, manual empty-desktop cleanup, and full local backup and restore are free. A shortcut still needs access to the action it calls. Adding layouts through a separate import or merge counts toward the free limit. A backup does not transfer a license or enable cloud sync.

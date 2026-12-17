@@ -14,6 +14,7 @@ body:
     attributes:
       label: "Topic · 主题"
       options:
+        - "Window workflows and display previews · 窗口工作流与多屏预览"
         - "Move and resize from anywhere · 自由拖窗与缩放"
         - "Other · 其他"
   - type: textarea
@@ -28,4 +29,4 @@ body:
     attributes:
       label: "GesSnap build and macOS version · GesSnap 构建号和系统版本"
       description: "Settings → General → Updates · 设置 → 通用 → 软件更新"
-      placeholder: "GesSnap 0.1.0 (Build 126), macOS 15.4"
+      placeholder: "GesSnap 0.1.0 (Build 131), macOS 15.4"
