@@ -1,6 +1,33 @@
 [
   {
     "version": "0.1.0",
+    "build": 144,
+    "date": "2026-12-21",
+    "notes": {
+      "zh": {
+        "title": "一个手势，恢复单屏或双屏的窗口排列",
+        "points": [
+          "新增 · 个人许可用户可以在工作流里选择两套排列。接上或拔掉显示器后，触发同一个手势就能恢复匹配的排列。",
+          "新增 · 运行前可查看哪些窗口已匹配。窗口标题变化或有多个匹配时，可为本次重试指定窗口，已恢复的分区保持原位。",
+          "新增 · 创建排列时可开启「按应用匹配」。即使浏览器标签页标题变了，只要该应用只有一个可见窗口，就能自动找到它。",
+          "新增 · 在「外观」里预览内置配色，收藏喜欢的主题。",
+          "修复 · 恢复排列时会考虑应用允许的最小窗口尺寸，并在预览里标出调整。"
+        ]
+      },
+      "en": {
+        "title": "One gesture for laptop and external display layouts",
+        "points": [
+          "New · With a Personal License, choose two arrangements in a workflow. Connect or disconnect your display and use the same gesture to restore the matching arrangement.",
+          "New · Check window matches before running a workflow. If a title changes or several windows match, choose a window for this retry. Completed zones stay in place.",
+          "New · Select Match by app when saving an arrangement. GesSnap can find your browser even after a tab title changes, as long as the app has just one visible window.",
+          "New · Preview built-in color schemes and save favorite themes in Appearance.",
+          "Fixed · Restoring an arrangement respects minimum window sizes set by apps. The preview shows any adjustments."
+        ]
+      }
+    }
+  },
+  {
+    "version": "0.1.0",
     "build": 131,
     "date": "2026-12-17",
     "notes": {
