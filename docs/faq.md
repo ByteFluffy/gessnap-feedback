@@ -2,11 +2,11 @@
 
 [简体中文](faq.zh-CN.md) · [User guide](guide.md) · [Feedback](../README.md)
 
-These answers cover [GesSnap 0.1.0 (Build 131)](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build131). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
+These answers cover [GesSnap 0.1.0 (Build 144)](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build144). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
 
 ## Why can't I restore a workflow after upgrading?
 
-Workflows require a Personal License. Build 131 is the first Developer ID release. Check that Privacy & Security → Accessibility allows the copy of GesSnap in Applications. If only some windows are missing, check that the display is connected and that each target window is open with a distinct title. Retry after correcting the failed step. [Window workflows](guide.md#window-workflows)
+Workflows require a Personal License. Build 131 is the first Developer ID release. Check that Privacy & Security → Accessibility allows the copy of GesSnap in Applications. If both or neither arrangement matches, check the display combinations. If only some windows are missing, click **Refresh windows** and choose a window from the same app for this retry. [Window workflows](guide.md#window-workflows)
 
 ## Why does the window return to its original position?
 
