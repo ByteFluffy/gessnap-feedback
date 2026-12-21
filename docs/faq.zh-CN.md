@@ -2,11 +2,11 @@
 
 [English](faq.md) · [用户指南](guide.zh-CN.md) · [反馈入口](../README.zh-CN.md)
 
-以下说明适用于 [GesSnap 0.1.0（Build 131）](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build131)。如果界面不同，请在「设置 → 通用 → 软件更新」查看构建号，并与 [GitHub 最新发布页](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)核对。
+以下说明适用于 [GesSnap 0.1.0（Build 144）](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build144)。如果界面不同，请在「设置 → 通用 → 软件更新」查看构建号，并与 [GitHub 最新发布页](https://github.com/ByteFluffy/gessnap-feedback/releases/latest)核对。
 
 ## 升级后为什么不能恢复工作流？
 
-工作流需要个人许可。Build 131 首次采用 Developer ID 签名，升级后请确认「隐私与安全性 → 辅助功能」允许的是「应用程序」里的 GesSnap。如果只有部分窗口未恢复，请检查对应屏幕是否在线、目标窗口是否存在、是否有重名窗口。根据失败步骤提示重试。[工作流用法](guide.zh-CN.md#窗口工作流)
+工作流需要个人许可。Build 131 首次采用 Developer ID 签名，升级后请确认「隐私与安全性 → 辅助功能」允许的是「应用程序」里的 GesSnap。若单屏和双屏排列都匹配或都不匹配，请检查两套排列的屏幕组合。若只有部分窗口未恢复，点「刷新窗口」，按提示为本次重试选择同一应用的窗口。[工作流用法](guide.zh-CN.md#窗口工作流)
 
 ## 拖动后窗口为什么又回去了？
 

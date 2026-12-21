@@ -2,12 +2,12 @@
 
 [简体中文](guide.zh-CN.md) · [FAQ](faq.md) · [Feedback](../README.md)
 
-This guide covers **GesSnap 0.1.0 (Build 131)**. Check **Settings → General → Updates** to find your build. Select **Release History** to browse past changes and see which version is installed. Earlier versions may show different gesture controls.
+This guide covers **GesSnap 0.1.0 (Build 144)**. Check **Settings → General → Updates** to find your build. Select **Release History** to browse past changes and see which version is installed. Earlier versions may show different gesture controls.
 
 ## Install GesSnap and enable Accessibility
 
-1. [Download the latest DMG from GitHub](https://github.com/ByteFluffy/gessnap-feedback/releases/latest). Build 131 supports macOS 13 or later on Apple silicon and Intel. Open the disk image and drag GesSnap into **Applications**.
-2. Open GesSnap from **Applications**. Build 131 is signed with Developer ID and notarized by Apple. Choose **Open** if prompted.
+1. [Download the latest DMG from GitHub](https://github.com/ByteFluffy/gessnap-feedback/releases/latest). Build 144 supports macOS 13 or later on Apple silicon and Intel. Open the disk image and drag GesSnap into **Applications**.
+2. Open GesSnap from **Applications**. Build 144 is signed with Developer ID and notarized by Apple. Choose **Open** if prompted.
 3. In **System Settings → Privacy & Security → Accessibility**, enable GesSnap so it can move and resize windows. Relaunch GesSnap if the change does not take effect.
 4. Click the GesSnap icon in the menu bar and open **Settings**. To repeat the introductory exercise, choose **Welcome Guide** under **General**.
 
@@ -16,7 +16,11 @@ This guide covers **GesSnap 0.1.0 (Build 131)**. Check **Settings → General �
 1. Activate a Personal License and enable Accessibility. Put a browser on the left and a notes window on the right. Click GesSnap in the menu bar and choose **Create Workflow from Current Windows**.
 2. Select both windows and click **Create Draft**. Under **Settings → Workflows**, drag one node onto another to swap their order. Check each display preview and the app that should receive focus.
 3. Name and save the workflow, then assign a shortcut or gesture. Move the windows and run it to check the result. A test run performs the actions.
-4. If a step fails, reconnect the required display or reopen the matching window. Resolve duplicate window titles before retrying. A workflow saves positions and sizes, not document contents.
+4. If a window is missing, reconnect its display, open the window and click **Refresh windows**. For a title mismatch or multiple matches, click **Choose for this retry**, pick a window from the same app and retry. Completed zones stay in place and the saved arrangement stays intact. Workflows do not back up document contents.
+
+**Browser titles keep changing?** When capturing a single window from an app, select **Match by app**. GesSnap moves it automatically only when that app has exactly one visible window. Existing arrangements keep their matching rules.
+
+**One gesture for your laptop and desk**. Save separate arrangements with and without the external display. In the step that restores windows, enable **By display** and select both arrangements. GesSnap matches the saved display combination or, if none was specified, the displays used in the arrangement. If both or neither match, choose the arrangements again.
 
 ## Snap one window or arrange an external display
 
