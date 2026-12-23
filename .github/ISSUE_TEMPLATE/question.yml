@@ -14,6 +14,7 @@ body:
     attributes:
       label: "Topic · 主题"
       options:
+        - "Gesture setup and quick reference · 手势设置与速查"
         - "Window workflows and display previews · 窗口工作流与多屏预览"
         - "Move and resize from anywhere · 自由拖窗与缩放"
         - "Other · 其他"

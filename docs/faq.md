@@ -2,7 +2,11 @@
 
 [简体中文](faq.zh-CN.md) · [User guide](guide.md) · [Feedback](../README.md)
 
-These answers cover [GesSnap 0.1.0 (Build 144)](https://github.com/ByteFluffy/gessnap-feedback/releases/tag/v0.1.0-build144). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
+These answers cover GesSnap 0.1.0 (Build 149). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
+
+## Why does double-tapping Command do nothing?
+
+Press and release the same Command key twice without typing, clicking or scrolling in between. Check Accessibility and the shortcut in **Settings → General → Gesture Quick Reference**. You can also use the [menu bar](guide.md#gesture-quick-reference). For missing gestures, check the device switch and app exclusions.
 
 ## Why can't I restore a workflow after upgrading?
 
@@ -47,7 +51,7 @@ A layout divides one screen into zones. A workspace can save a group of display 
 | Task | Free | Personal License adds |
 | --- | --- | --- |
 | Arrange windows | Seven editable built-in layouts, one additional custom layout, and unlimited displays | Unlimited custom layouts, app and window-title bindings |
-| Move and resize from anywhere | Move, resize, snap and customize keys | Same as Free |
+| Move and resize from anywhere | Move, resize, swap adjacent windows, snap and customize keys | Same as Free |
 | Hot corners and screen edges | Global rules, app exclusions, dot grid and haptics | Different actions for each app |
 | Mouse wheel | Global speed, smoothness, direction, pause keys, and preview | Per-app speed, direction, and smoothing |
 | Use gestures | Unlimited global mouse and trackpad rules, including opening multiple apps, files, or URLs in one action | Per-app rules, applying a workspace, and visual workflows |
