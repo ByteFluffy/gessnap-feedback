@@ -1,6 +1,29 @@
 [
   {
     "version": "0.1.0",
+    "build": 149,
+    "date": "2026-12-23",
+    "notes": {
+      "zh": {
+        "title": "连按两次 ⌘，查看当前应用的手势",
+        "points": [
+          "新增 · 快速连按并松开同一侧的 ⌘，或从菜单栏打开「手势速查」。输入「左半屏」就能查看手势轨迹和触发条件。按 Esc 收起，在「设置 → 通用」可更改或关闭快捷键。",
+          "新增 · 在新手引导中选择鼠标、触控板或两者，一次启用左半屏、右半屏和最大化手势。已有绑定会保留，升级后也可以从「设置 → 通用」重新打开引导。",
+          "新增 · 开启「自由拖窗与缩放」后，按住 ⌥⌘，在两个相邻窗口的分界处右键拖动可一起调整大小，左键拖入另一个窗口可交换位置。按 Esc 取消。"
+        ]
+      },
+      "en": {
+        "title": "Double-tap ⌘ to see gestures for the current app",
+        "points": [
+          "New · Tap and release the same Command key twice or choose Gesture Quick Reference from the menu bar. Search for “Left half” to see the gesture and when it works. Press Esc to close the panel. Change or disable the shortcut in Settings → General.",
+          "New · Choose a mouse, a trackpad, or both in the Welcome Guide to enable gestures for the left half, right half, and maximize actions. Existing bindings stay intact. Reopen the guide in Settings → General after upgrading.",
+          "New · Enable Move and resize from anywhere, then hold ⌥⌘ near the shared edge of two aligned windows. Right-drag to resize both or left-drag into the other window to swap them. Press Esc to cancel."
+        ]
+      }
+    }
+  },
+  {
+    "version": "0.1.0",
     "build": 144,
     "date": "2026-12-21",
     "notes": {
