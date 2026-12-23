@@ -2,7 +2,7 @@
 
 [简体中文](guide.zh-CN.md) · [FAQ](faq.md) · [Feedback](../README.md)
 
-This guide covers **GesSnap 0.1.0 (Build 149)**. Check **Settings → General → Updates** to find your build. Select **Release History** to browse past changes and see which version is installed. Earlier versions may show different gesture controls.
+This guide covers **GesSnap 0.1.0 (Build 153)**. Check **Settings → General → Updates** to find your build. Select **Release History** to browse past changes and see which version is installed. Earlier versions may show different gesture controls.
 
 ## Install GesSnap and enable Accessibility
 
@@ -13,23 +13,31 @@ This guide covers **GesSnap 0.1.0 (Build 149)**. Check **Settings → General �
 
 ## Gesture Quick Reference
 
-Switch to the app you want to check. Tap and release the same Command key twice, or select **Gesture Quick Reference** from the menu bar. Search for “Left half” to see the stroke, device and trigger conditions. Looking up a gesture never runs it. Press Esc or use the shortcut again to close the panel.
+Switch to the app you want to check. Tap and release the same Command key twice, or select **Gesture Quick Reference** from the menu bar. Search for “Left half” to see the stroke, device and trigger conditions. Click the pencil to edit that rule for the matching device and app. Opening the editor never runs the gesture. Cancel to leave the rule unchanged. If no gestures appear, check the device or app exclusion settings suggested in the panel. Press Esc or use the shortcut again to close the panel.
 
 Under **Settings → General → Gesture Quick Reference**, record a key combination or function key, clear the shortcut or restore the default. The shortcut stays on this Mac.
 
 ## Set up snapping gestures in the Welcome Guide
+
+If your main display has no layout, choose **Use Recommended Layout** for two equal halves or **Set Up Later**. The guide saves your choice when you finish. Reopening the guide keeps your current layout unless you pick another.
 
 In step three, choose a mouse, a trackpad, or both, then click **Enable Selected Gestures**. Skipping adds no gestures. Existing bindings stay intact. Try these actions in a resizable Finder window.
 
 - Hold the right mouse button and draw ‹, ›, or ↑ to snap left, snap right, or maximize.
 - With a trackpad, point to a blank area of the title bar, rest two fingers until dots appear, then swipe left, right, or up.
 
+## Pick a second window
+
+1. Open two resizable windows on the same display, for example a browser and Notes. In **Settings → General → Drag snapping**, turn on **Suggest a second window after a snap gesture**. This free option is off by default and applies only to this Mac.
+2. Snap the browser to the left half with a mouse or trackpad gesture. If the other half is free, click Notes in the list or press ↑ or ↓ and Return.
+3. Press Esc to dismiss the list without moving a second window. After placing it, undo once to restore just that window.
+
 ## Window workflows
 
 1. Activate a Personal License and enable Accessibility. Put a browser on the left and a notes window on the right. Click GesSnap in the menu bar and choose **Create Workflow from Current Windows**.
 2. Select both windows and click **Create Draft**. Under **Settings → Workflows**, drag one node onto another to swap their order. Check each display preview and the app that should receive focus.
 3. Name and save the workflow, then assign a shortcut or gesture. Move the windows and run it to check the result. A test run performs the actions.
-4. If a window is missing, reconnect its display, open the window and click **Refresh windows**. For a title mismatch or multiple matches, click **Choose for this retry**, pick a window from the same app and retry. Completed zones stay in place and the saved arrangement stays intact. Workflows do not back up document contents.
+4. If a title has changed or several windows match, click **Choose Window to Continue** in the menu bar notification when a replacement is available. Pick the right window from the same app and click **Retry Unfinished Steps**. Completed steps, saved arrangements and unsaved edits stay intact. If the button is missing, reconnect the display or reopen the window, then click **Refresh windows** in the workflow preview. Workflows do not back up document contents.
 
 **Browser titles keep changing?** When capturing a single window from an app, select **Match by app**. GesSnap moves it automatically only when that app has exactly one visible window. Existing arrangements keep their matching rules.
 
@@ -84,6 +92,15 @@ To move a window, point at a movable window first. To open an app, try a global 
 ## Add a shortcut or back up your setup
 
 - In **Shortcuts**, choose a target and record a key combination. To target a specific zone, assign a layout to your main display first.
-- Use **Import/Export** to save a local backup. A full restore replaces the current configuration, so export the destination Mac’s settings first and review the import preview. Keep backups private because they can contain app names, paths, and window matching rules.
+- Choose **Backup & Restore → Export Settings** to save a local backup. Use **Import Settings** to restore it. A full restore replaces the current configuration, so export the destination Mac’s settings first and review the import preview. Keep backups private because they can contain app names, paths, and window matching rules.
+
+## Back up and restore with iCloud
+
+1. Open **Settings → Backup & Restore**. For a first try, select only **General Preferences**. This covers gesture hints, on-screen tips and overlay animations. You can also choose themes, layouts and workspaces, gestures and shortcuts, or workflows.
+2. Click **Preview Upload** to compare counts on this Mac and in your private iCloud account. **Upload to iCloud** replaces only the selected categories. Cancel to leave the backup unchanged. Choosing categories does not turn on automatic sync.
+3. On another Mac signed in to the same iCloud account, click **Preview Restore**. Select the categories to restore. Review additions, replacements and skipped items. Match displays and windows on this Mac if prompted, then click **Confirm restore**.
+4. GesSnap backs up your local configuration before applying changes. Selected colors and preferences replace current values. Items with matching IDs keep their local version. Review new gesture rules and shortcuts before enabling them.
+
+Review layout and workflow names for personal details before uploading. Custom strokes, scripts, menu actions and workflows that depend on URLs, file paths or window titles are skipped. Keep a separate local backup for a full configuration restore.
 
 For workspace snapshots, license limits, and moving to another Mac, see the [FAQ](faq.md).
