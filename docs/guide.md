@@ -2,14 +2,27 @@
 
 [简体中文](guide.zh-CN.md) · [FAQ](faq.md) · [Feedback](../README.md)
 
-This guide covers **GesSnap 0.1.0 (Build 144)**. Check **Settings → General → Updates** to find your build. Select **Release History** to browse past changes and see which version is installed. Earlier versions may show different gesture controls.
+This guide covers **GesSnap 0.1.0 (Build 149)**. Check **Settings → General → Updates** to find your build. Select **Release History** to browse past changes and see which version is installed. Earlier versions may show different gesture controls.
 
 ## Install GesSnap and enable Accessibility
 
-1. [Download the latest DMG from GitHub](https://github.com/ByteFluffy/gessnap-feedback/releases/latest). Build 144 supports macOS 13 or later on Apple silicon and Intel. Open the disk image and drag GesSnap into **Applications**.
-2. Open GesSnap from **Applications**. Build 144 is signed with Developer ID and notarized by Apple. Choose **Open** if prompted.
+1. [Download the latest DMG from GitHub](https://github.com/ByteFluffy/gessnap-feedback/releases/latest). GesSnap supports macOS 13 or later on Apple silicon and Intel. Open the disk image and drag GesSnap into **Applications**.
+2. Open GesSnap from **Applications**. The public installer is signed with Developer ID and notarized by Apple. Choose **Open** if prompted.
 3. In **System Settings → Privacy & Security → Accessibility**, enable GesSnap so it can move and resize windows. Relaunch GesSnap if the change does not take effect.
-4. Click the GesSnap icon in the menu bar and open **Settings**. To repeat the introductory exercise, choose **Welcome Guide** under **General**.
+4. Click the GesSnap icon in the menu bar and open **Settings**. Choose **General → Welcome Guide** to revisit setup.
+
+## Gesture Quick Reference
+
+Switch to the app you want to check. Tap and release the same Command key twice, or select **Gesture Quick Reference** from the menu bar. Search for “Left half” to see the stroke, device and trigger conditions. Looking up a gesture never runs it. Press Esc or use the shortcut again to close the panel.
+
+Under **Settings → General → Gesture Quick Reference**, record a key combination or function key, clear the shortcut or restore the default. The shortcut stays on this Mac.
+
+## Set up snapping gestures in the Welcome Guide
+
+In step three, choose a mouse, a trackpad, or both, then click **Enable Selected Gestures**. Skipping adds no gestures. Existing bindings stay intact. Try these actions in a resizable Finder window.
+
+- Hold the right mouse button and draw ‹, ›, or ↑ to snap left, snap right, or maximize.
+- With a trackpad, point to a blank area of the title bar, rest two fingers until dots appear, then swipe left, right, or up.
 
 ## Window workflows
 
@@ -41,6 +54,8 @@ Open **Gestures → Mouse** and enable the device. Try a gesture under **Presets
 3. While moving the front window, add Shift and release the mouse over a highlighted zone. Release just Shift to keep moving freely. Release a move or resize key first, or press Esc, to restore the original position and size.
 
 Click a shortcut field to change it. Snapping needs at least one extra modifier. Resetting the three fields leaves the separate title-bar drag trigger alone. You can press and drag on a trackpad. Resizing needs a device that can sustain a secondary-button drag. For conflicts, change the keys, exclude the app from window snapping under App exclusions, or turn the feature off.
+
+**Resize or swap adjacent windows**. Align two windows side by side or one above the other on the same display, up to 16 points apart. Start within 20 points of the shared edge, away from corners. Hold the default keys ⌥⌘ and right-drag to resize both windows. To swap positions, left-drag into the other window and release when you see **Release to swap windows**. Press Esc to cancel or use **Restore previous position** afterward to undo both moves.
 
 ## Adjust volume and brightness at screen edges
 
