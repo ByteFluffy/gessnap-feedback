@@ -2,15 +2,19 @@
 
 [简体中文](faq.zh-CN.md) · [User guide](guide.md) · [Feedback](../README.md)
 
-These answers cover GesSnap 0.1.0 (Build 149). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
+These answers cover GesSnap 0.1.0 (Build 153). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
 
 ## Why does double-tapping Command do nothing?
 
 Press and release the same Command key twice without typing, clicking or scrolling in between. Check Accessibility and the shortcut in **Settings → General → Gesture Quick Reference**. You can also use the [menu bar](guide.md#gesture-quick-reference). For missing gestures, check the device switch and app exclusions.
 
+## Why is there no second-window suggestion?
+
+Enable [second-window suggestions](guide.md#pick-a-second-window), then use a mouse or trackpad gesture to snap left or right. Keyboard shortcuts, title-bar drags and workflows skip this prompt. It also stays hidden when another window fits the opposite half or no eligible window is available on that display. Windows from the same app with identical titles are omitted. If a candidate moves, closes or changes title, repeat the gesture.
+
 ## Why can't I restore a workflow after upgrading?
 
-Workflows require a Personal License. Build 131 is the first Developer ID release. Check that Privacy & Security → Accessibility allows the copy of GesSnap in Applications. If both or neither arrangement matches, check the display combinations. If only some windows are missing, click **Refresh windows** and choose a window from the same app for this retry. [Window workflows](guide.md#window-workflows)
+Workflows require a Personal License. Build 131 is the first Developer ID release. Check that Privacy & Security → Accessibility allows the copy of GesSnap in Applications. If both or neither arrangement matches, check the display combinations. If only some windows are missing, click **Choose Window to Continue** when offered. Otherwise, open the matching window and click **Refresh windows** in the workflow preview. [Window workflows](guide.md#window-workflows)
 
 ## Why does the window return to its original position?
 
@@ -46,18 +50,22 @@ Selecting a layout assigns zones to that screen. Click **Arrange Windows** to mo
 
 A layout divides one screen into zones. A workspace can save a group of display layouts or a snapshot of recognizable windows. A snapshot needs the windows to be open and uniquely identifiable. App bindings can launch an app when configured to do so. Save your documents separately.
 
+## Why did iCloud skip some settings?
+
+Check that both Macs use the same iCloud account. [Preview Upload](guide.md#back-up-and-restore-with-icloud) shows what can move. When a category has no transferable items on this Mac but has data in iCloud, **Keep in iCloud** protects that copy. If your account, backup or local settings change, open a fresh preview. Device-specific shortcuts and the second-window suggestion switch stay on this Mac.
+
 ## Which features are free?
 
 | Task | Free | Personal License adds |
 | --- | --- | --- |
-| Arrange windows | Seven editable built-in layouts, one additional custom layout, and unlimited displays | Unlimited custom layouts, app and window-title bindings |
+| Arrange windows | Second-window suggestions, seven editable built-in layouts, one additional custom layout, and unlimited displays | Unlimited custom layouts, app and window-title bindings |
 | Move and resize from anywhere | Move, resize, swap adjacent windows, snap and customize keys | Same as Free |
 | Hot corners and screen edges | Global rules, app exclusions, dot grid and haptics | Different actions for each app |
 | Mouse wheel | Global speed, smoothness, direction, pause keys, and preview | Per-app speed, direction, and smoothing |
 | Use gestures | Unlimited global mouse and trackpad rules, including opening multiple apps, files, or URLs in one action | Per-app rules, applying a workspace, and visual workflows |
 | Manage multiple screens | Assign layouts per display and arrange open windows | Named workspaces, window snapshots, automatic switching by display combination, and workspace package import/export |
 
-You can also send shortcuts, choose menu items, and set a custom window position with a free gesture rule. Global shortcuts, app exclusions, appearance settings, the notch quick strip, manual empty-desktop cleanup, and full local backup and restore are free. A shortcut still needs access to the action it calls. Adding layouts through a separate import or merge counts toward the free limit. A backup does not transfer a license or enable cloud sync.
+You can also send shortcuts, choose menu items, and set a custom window position with a free gesture rule. Global shortcuts, app exclusions, appearance settings, the notch quick strip, manual empty-desktop cleanup, and full local backup and restore are free. A shortcut still needs access to the action it calls. Adding layouts through a separate import or merge counts toward the free limit. Manual iCloud backup and restore are also free. The same layout limits and Personal License requirements apply after restoring. Backups do not transfer licenses or sync changes automatically.
 
 ## What happens when I click a lock?
 

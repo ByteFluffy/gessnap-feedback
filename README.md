@@ -8,6 +8,8 @@ GesSnap is a Mac window manager for drag snapping, mouse gestures, and trackpad 
 
 GesSnap runs on macOS 13 or later on Apple silicon and Intel. The public installer is signed with Developer ID and notarized by Apple. See [installation and permissions](https://gessnap.com/en/guide/).
 
+**Build 153 · [iCloud backup](docs/guide.md#back-up-and-restore-with-icloud)**. Choose which settings to move to another Mac and review them before restoring. You can also [pick a second window](docs/guide.md#pick-a-second-window) after a snap gesture or resume an interrupted window workflow.
+
 **Build 149 · [Gesture Quick Reference](docs/guide.md#gesture-quick-reference)**. Double-tap the same Command key to look up gestures for the current app. Set up gestures by device in the Welcome Guide and resize or swap adjacent windows.
 
 **Build 144 · [Window workflows](docs/guide.md#window-workflows)**. With a Personal License, use the same gesture to restore one arrangement on your laptop and another when an external display is connected.
