@@ -1,6 +1,33 @@
 [
   {
     "version": "0.1.0",
+    "build": 153,
+    "date": "2026-12-23",
+    "notes": {
+      "zh": {
+        "title": "用 iCloud 迁移配置，分屏后直接选窗",
+        "points": [
+          "新增 · 在「设置 → 备份与恢复」选择主题、布局与工作区、手势与快捷键、工作流或通用偏好，预览后手动备份到个人 iCloud。换 Mac 后可按分类恢复，确认前不会更改本机配置。免费可用，不会自动同步。",
+          "新增 · 在「设置 → 通用 → 拖动吸附」开启「手势分屏后提示补位」。用鼠标或触控板手势将窗口放到左半屏或右半屏后，点选另一扇窗口补齐空位，按 Esc 可取消。此选项默认关闭。",
+          "新增 · 工作流恢复排列时遇到标题变化或多个匹配窗口，点「选窗继续」指定替代窗口，只重试未完成的步骤。此次选择不会改动已保存的排列。",
+          "优化 · 双击同侧 ⌘ 打开手势速查，点铅笔即可编辑当前应用和设备的规则。找不到手势时可直接检查设备、应用排除和辅助功能权限。",
+          "修复 · 工作流预览和选窗恢复中的错误提示留在对应行内，出现提示时按钮和窗口列表保持原位。"
+        ]
+      },
+      "en": {
+        "title": "Move settings with iCloud and pick a second window after snapping",
+        "points": [
+          "New · In Settings → Backup & Restore, preview and manually back up themes, layouts and workspaces, gestures and shortcuts, workflows, or preferences to your private iCloud account. Restore selected categories on another Mac after reviewing them. Backups are free and never sync automatically.",
+          "New · Turn on Suggest a second window after a snap gesture in Settings → General → Drag snapping. Snap a window left or right with a mouse or trackpad gesture, then pick a window for the other half. Press Esc to cancel. This option is off by default.",
+          "New · If a window title changes or several windows match during a workflow, use Choose Window to Continue to pick a replacement and retry only unfinished steps. Your saved arrangement stays intact.",
+          "Improved · Double-tap the same Command key to open Gesture Quick Reference. Click the pencil to edit a rule for the current app and device. If a gesture is missing, check device settings, app exclusions and Accessibility access from the panel.",
+          "Fixed · Workflow previews and window recovery now show errors in the affected row, keeping buttons and the window list in place."
+        ]
+      }
+    }
+  },
+  {
+    "version": "0.1.0",
     "build": 149,
     "date": "2026-12-23",
     "notes": {
