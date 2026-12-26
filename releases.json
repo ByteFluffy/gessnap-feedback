@@ -1,6 +1,33 @@
 [
   {
     "version": "0.1.0",
+    "build": 162,
+    "date": "2026-12-26",
+    "notes": {
+      "zh": {
+        "title": "把当前桌面保存为布局",
+        "points": [
+          "新增 · 在菜单栏或「布局与桌面」选择「保存当前桌面布局」，勾选同一屏幕上的窗口即可保存，也能加入顶部快捷条。每次保存占一套自定义布局，绑定应用需要个人许可。",
+          "新增 · 在布局编辑器中点击分区图钉，保存并应用布局。切换窗口时可查看置顶的实时预览，点击返回原窗口，右键停止。首次使用需允许屏幕录制。",
+          "优化 · 在「工作流 → 管理排列」中找到已有的窗口排列。缺少所需窗口或显示器时，相关操作会预先变灰，减少桌面弹窗打扰。",
+          "优化 · 快捷键动作可看图选择。拖动吸附、手势和滚轮等设置共用同一个按键录制控件，按 Esc 取消。",
+          "修复 · 常用手势列表随设置窗口宽度调整，工作流画布的展开箭头指向右上和左下。"
+        ]
+      },
+      "en": {
+        "title": "Save your current desktop as a layout",
+        "points": [
+          "New · Choose Save Current Desktop Layout in the menu bar or Layouts & Desktops. Pick windows on one display and optionally add the layout to the Quick Strip. Each save uses one custom layout. Assigning apps requires a personal license.",
+          "New · Pin a zone in the layout editor, then save and apply the layout. A live preview stays on top when you switch windows. Click to return to the original window or right-click to stop. Allow Screen Recording on first use.",
+          "Improved · Find existing window arrangements under Workflows → Arrangements. Actions that need a missing window or display are dimmed in advance, with fewer pop-ups on your desktop.",
+          "Improved · Choose shortcut actions visually. Drag snapping, gestures and scrolling now share one shortcut recorder. Press Esc to cancel.",
+          "Fixed · The common gestures list fits the settings window as you resize it. The workflow canvas expand arrows now point to the upper right and lower left."
+        ]
+      }
+    }
+  },
+  {
+    "version": "0.1.0",
     "build": 153,
     "date": "2026-12-23",
     "notes": {
