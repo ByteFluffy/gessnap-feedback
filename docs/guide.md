@@ -2,7 +2,7 @@
 
 [简体中文](guide.zh-CN.md) · [FAQ](faq.md) · [Feedback](../README.md)
 
-This guide covers **GesSnap 0.1.0 (Build 153)**. Check **Settings → General → Updates** to find your build. Select **Release History** to browse past changes and see which version is installed. Earlier versions may show different gesture controls.
+This guide covers **GesSnap 0.1.0 (Build 162)**. Check **Settings → General → Updates** to find your build. Select **Release History** to browse past changes and see which version is installed. Earlier versions may show different gesture controls.
 
 ## Install GesSnap and enable Accessibility
 
@@ -28,20 +28,38 @@ In step three, choose a mouse, a trackpad, or both, then click **Enable Selected
 
 ## Pick a second window
 
-1. Open two resizable windows on the same display, for example a browser and Notes. In **Settings → General → Drag snapping**, turn on **Suggest a second window after a snap gesture**. This free option is off by default and applies only to this Mac.
+1. Open two resizable windows on the same display, for example a browser and Notes. In **Settings → General → Drag snapping**, turn on **Choose a second window after a split-screen gesture**. This free option is off by default and applies only to this Mac.
 2. Snap the browser to the left half with a mouse or trackpad gesture. If the other half is free, click Notes in the list or press ↑ or ↓ and Return.
 3. Press Esc to dismiss the list without moving a second window. After placing it, undo once to restore just that window.
 
+## Save the current desktop layout
+
+1. Activate a Personal License and allow Accessibility. Arrange windows on one display, for example a browser on the left and Notes on the right.
+2. On that display, choose **GesSnap → Save Current Desktop Layout** in the menu bar. You can also select the display under **Settings → Layouts & Desktops** and save from there.
+3. Select windows and name the layout. Optionally select **Add to the top Quick Strip** or **Enable Quick Strip and add layout**, then save.
+4. Next time, click the layout in the Quick Strip or select it in **Layouts & Desktops** and click **Arrange Windows**. By default, only visible windows move. To open an app as needed, enable **Launch if not running** for its zone in the layout editor.
+
+Each save counts as one custom layout. Each window becomes a zone with an app, relative position and size. Saving leaves windows and display assignments in place and creates no workflow or window arrangement.
+
+Window titles are omitted, so two windows from the same app may swap places. To distinguish them, select a unique title in the layout editor’s **Window** menu. Keep **Auto** for frequently changing titles.
+
+## Pin a window preview
+
+In the layout editor, assign an app to a zone, click the pin in its upper-right corner, then save and manually apply the layout. Allow Screen Recording when prompted. Switch to another window to see a **read-only live preview** in the original position. The original window keeps its normal stacking order.
+
+- Click the preview to return to the original window. Right-click to stop this session. The preview pauses when the window has focus, is hidden or minimized, or leaves the current desktop.
+- Pin one zone per layout. Click the pin again and save to remove it, or click another pin to switch targets. Applying an unpinned layout keeps the active preview.
+- Previews require macOS 13 or later, a Personal License, Accessibility and Screen Recording. GesSnap captures only the selected window, skips the rest of the screen and audio, and saves no footage.
+
 ## Window workflows
 
-1. Activate a Personal License and enable Accessibility. Put a browser on the left and a notes window on the right. Click GesSnap in the menu bar and choose **Create Workflow from Current Windows**.
-2. Select both windows and click **Create Draft**. Under **Settings → Workflows**, drag one node onto another to swap their order. Check each display preview and the app that should receive focus.
-3. Name and save the workflow, then assign a shortcut or gesture. Move the windows and run it to check the result. A test run performs the actions.
-4. If a title has changed or several windows match, click **Choose Window to Continue** in the menu bar notification when a replacement is available. Pick the right window from the same app and click **Retry Unfinished Steps**. Completed steps, saved arrangements and unsaved edits stay intact. If the button is missing, reconnect the display or reopen the window, then click **Refresh windows** in the workflow preview. Workflows do not back up document contents.
+1. Activate a Personal License and allow Accessibility. Click **+** in **Settings → Workflows** and add steps to the blank canvas. Try opening a URL, moving an app window, then switching to another app. Drag one node onto another to swap their order.
+2. Preview the positions on each display, name and save the workflow, then assign a gesture or shortcut. A test run performs real actions. If you have unsaved edits, **Run Saved Version** keeps your draft intact.
+3. To run the workflow when you dock your Mac, enable **Run when this display combination reconnects** in its triggers. All steps run on this Mac when the displays change to a unique match. Launching GesSnap skips this trigger. Enable it again after editing and saving steps.
 
-**Browser titles keep changing?** When capturing a single window from an app, select **Match by app**. GesSnap moves it automatically only when that app has exactly one visible window. Existing arrangements keep their matching rules.
+**Find an old arrangement**. Go to **Workflows → Arrangements** for window arrangements and display combinations from older workspaces. **Save Display Combination** records only the layout assigned to each display. **Update from current windows** replaces the arrangement for every workflow that uses it.
 
-**One gesture for your laptop and desk**. Save separate arrangements with and without the external display. In the step that restores windows, enable **By display** and select both arrangements. GesSnap matches the saved display combination or, if none was specified, the displays used in the arrangement. If both or neither match, choose the arrangements again.
+**Retry unfinished steps**. If a window no longer matches, click the workflow’s eye icon to open **Run Preview**, select a replacement from the same app and click **Retry Unfinished Steps**. The choice applies only to this retry. Completed steps stay complete. If no candidates appear, reopen the window and click **Refresh windows**.
 
 ## Snap one window or arrange an external display
 
@@ -91,16 +109,18 @@ To move a window, point at a movable window first. To open an app, try a global 
 
 ## Add a shortcut or back up your setup
 
-- In **Shortcuts**, choose a target and record a key combination. To target a specific zone, assign a layout to your main display first.
+- In **Settings → Shortcuts**, click an action icon. Choose **Apply layout** and a layout thumbnail to arrange several windows, or **Pick zone** and a zone on the main display to move one window. If no zones appear, assign a layout to the main display first.
+- Click **Record Shortcut** and press a key combination. Press Esc or click again to cancel. Before trying **Move right** or another direction, use a shortcut to move the window to a specific zone.
+- You can also click **Add recommended shortcuts**. If you already have shortcuts, click **View recommended set** to preview the list. Confirming replaces all existing shortcuts.
 - Choose **Backup & Restore → Export Settings** to save a local backup. Use **Import Settings** to restore it. A full restore replaces the current configuration, so export the destination Mac’s settings first and review the import preview. Keep backups private because they can contain app names, paths, and window matching rules.
 
 ## Back up and restore with iCloud
 
-1. Open **Settings → Backup & Restore**. For a first try, select only **General Preferences**. This covers gesture hints, on-screen tips and overlay animations. You can also choose themes, layouts and workspaces, gestures and shortcuts, or workflows.
+1. Open **Settings → Backup & Restore**. For a first try, select only **General Preferences**. This covers gesture hints, action hints and overlay animations. You can also choose themes, layouts and arrangements, gestures and shortcuts, or workflows. Display assignments stay on the original Mac.
 2. Click **Preview Upload** to compare counts on this Mac and in your private iCloud account. **Upload to iCloud** replaces only the selected categories. Cancel to leave the backup unchanged. Choosing categories does not turn on automatic sync.
 3. On another Mac signed in to the same iCloud account, click **Preview Restore**. Select the categories to restore. Review additions, replacements and skipped items. Match displays and windows on this Mac if prompted, then click **Confirm restore**.
 4. GesSnap backs up your local configuration before applying changes. Selected colors and preferences replace current values. Items with matching IDs keep their local version. Review new gesture rules and shortcuts before enabling them.
 
 Review layout and workflow names for personal details before uploading. Custom strokes, scripts, menu actions and workflows that depend on URLs, file paths or window titles are skipped. Keep a separate local backup for a full configuration restore.
 
-For workspace snapshots, license limits, and moving to another Mac, see the [FAQ](faq.md).
+For saved arrangements, license limits, and moving to another Mac, see the [FAQ](faq.md).
