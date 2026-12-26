@@ -2,7 +2,7 @@
 
 [简体中文](faq.zh-CN.md) · [User guide](guide.md) · [Feedback](../README.md)
 
-These answers cover GesSnap 0.1.0 (Build 153). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
+These answers cover GesSnap 0.1.0 (Build 162). If the controls look different, check **Settings → General → Updates** and compare your build with the [latest GitHub release](https://github.com/ByteFluffy/gessnap-feedback/releases/latest).
 
 ## Why does double-tapping Command do nothing?
 
@@ -12,9 +12,11 @@ Press and release the same Command key twice without typing, clicking or scrolli
 
 Enable [second-window suggestions](guide.md#pick-a-second-window), then use a mouse or trackpad gesture to snap left or right. Keyboard shortcuts, title-bar drags and workflows skip this prompt. It also stays hidden when another window fits the opposite half or no eligible window is available on that display. Windows from the same app with identical titles are omitted. If a candidate moves, closes or changes title, repeat the gesture.
 
-## Why can't I restore a workflow after upgrading?
+## Why is a workflow unavailable or only partly complete?
 
-Workflows require a Personal License. Build 131 is the first Developer ID release. Check that Privacy & Security → Accessibility allows the copy of GesSnap in Applications. If both or neither arrangement matches, check the display combinations. If only some windows are missing, click **Choose Window to Continue** when offered. Otherwise, open the matching window and click **Refresh windows** in the workflow preview. [Window workflows](guide.md#window-workflows)
+Workflows require a Personal License and Accessibility. Hover over a disabled Run button to see why. Check that the target display is connected, the file still exists and the app is installed. An Open App step can launch an app that is not running.
+
+Global actions run without pop-up reports. In **Settings → Workflows**, click the eye icon and hover over **Incomplete** for details. If a window in an older arrangement no longer matches, [choose a replacement and retry](guide.md#window-workflows).
 
 ## Why does the window return to its original position?
 
@@ -46,9 +48,19 @@ In **Gestures → Mouse**, check the button, modifiers, and whether the rule is 
 
 Selecting a layout assigns zones to that screen. Click **Arrange Windows** to move existing windows. After reconnecting a display, check the selected screen and its layout before arranging again. A Mac with two monitors still uses just one activation. See [multi-display workflows](https://gessnap.com/en/workflows/).
 
-## What is the difference between a layout and a workspace?
+## Should I save a layout, a display combination or a workflow?
 
-A layout divides one screen into zones. A workspace can save a group of display layouts or a snapshot of recognizable windows. A snapshot needs the windows to be open and uniquely identifiable. App bindings can launch an app when configured to do so. Save your documents separately.
+- To put your browser and Notes back side by side, [save the current desktop layout](guide.md#save-the-current-desktop-layout). This remembers app zones on one display. It cannot restore web pages or documents.
+- To remember which layout belongs on each display, save a display combination under **Workflows → Arrangements**. Window arrangements from older workspaces also live here. Open matching windows before restoring them.
+- To open a URL, move a window and switch apps in order, [create a workflow](guide.md#window-workflows).
+
+## Why is my saved layout disabled?
+
+Show the apps on the current desktop and restore minimized windows. If no bound app has a usable window and none can launch automatically, Arrange Windows and that Quick Strip item are disabled. You can still arrange a subset of available windows. Automatic launch only applies to apps that are not running.
+
+## Why doesn't the pin keep the original window on top?
+
+The pin shows a [read-only live preview](guide.md#pin-a-window-preview). Assign the app, save the layout, make all bound windows available, then manually arrange them and switch to another window. If the preview is missing, check GesSnap’s Accessibility and Screen Recording permissions in **System Settings → Privacy & Security**. Reopen GesSnap if prompted and apply the layout again. Ordinary snapping needs no Screen Recording permission.
 
 ## Why did iCloud skip some settings?
 
@@ -58,12 +70,12 @@ Check that both Macs use the same iCloud account. [Preview Upload](guide.md#back
 
 | Task | Free | Personal License adds |
 | --- | --- | --- |
-| Arrange windows | Second-window suggestions, seven editable built-in layouts, one additional custom layout, and unlimited displays | Unlimited custom layouts, app and window-title bindings |
+| Arrange windows | Second-window suggestions, seven editable built-in layouts, one additional custom layout, and unlimited displays | Unlimited custom layouts, saving the current desktop layout, app and window-title bindings, and pinned read-only previews |
 | Move and resize from anywhere | Move, resize, swap adjacent windows, snap and customize keys | Same as Free |
 | Hot corners and screen edges | Global rules, app exclusions, dot grid and haptics | Different actions for each app |
 | Mouse wheel | Global speed, smoothness, direction, pause keys, and preview | Per-app speed, direction, and smoothing |
-| Use gestures | Unlimited global mouse and trackpad rules, including opening multiple apps, files, or URLs in one action | Per-app rules, applying a workspace, and visual workflows |
-| Manage multiple screens | Assign layouts per display and arrange open windows | Named workspaces, window snapshots, automatic switching by display combination, and workspace package import/export |
+| Use gestures | Unlimited global mouse and trackpad rules, including opening multiple apps, files, or URLs in one action | Per-app rules, restoring arrangements, and visual workflows |
+| Manage multiple screens | Assign layouts per display and arrange open windows | Saving display combinations, updating arrangements, running workflows on display changes, and workspace package import/export |
 
 You can also send shortcuts, choose menu items, and set a custom window position with a free gesture rule. Global shortcuts, app exclusions, appearance settings, the notch quick strip, manual empty-desktop cleanup, and full local backup and restore are free. A shortcut still needs access to the action it calls. Adding layouts through a separate import or merge counts toward the free limit. Manual iCloud backup and restore are also free. The same layout limits and Personal License requirements apply after restoring. Backups do not transfer licenses or sync changes automatically.
 
